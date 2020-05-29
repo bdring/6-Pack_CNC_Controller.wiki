@@ -13,3 +13,10 @@ Here is the basic schematic. It has 4 I/O pins, Gnd, 5V and VMot. VMot is determ
 Here are the dimensions. The mounting hole is not connected to ground on the controller side. The side with the hole is assumed to be the board edge side. and should have most of the external connections.
 
 ![](http://www.buildlog.net/blog/wp-content/uploads/2020/05/spindle_module_dims.png)
+
+### Planned module
+
+* PWM/Laser This has a 5V PWM, Ebable and Direction signal
+* RS485 Modbus: For use with VFDs
+* 0-10V Output: Some speed controllers use this.
+* Relay: For use with AC and DC spindles

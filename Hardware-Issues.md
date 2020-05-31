@@ -5,4 +5,8 @@
   * Second microcontroller. Cheap, but requires second firmware and upload. OTA issues?
 
 ![](http://www.buildlog.net/blog/wp-content/uploads/2020/05/driver_socket.png)
+
+Renumber Shift register pins
+
+Fix via in some shift register pads
  

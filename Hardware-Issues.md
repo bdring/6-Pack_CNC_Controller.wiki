@@ -6,7 +6,7 @@
 
 ![](http://www.buildlog.net/blog/wp-content/uploads/2020/05/driver_socket.png)
 
-Renumber Shift register pins
-
-Fix via in some shift register pads
+* Renumber Shift register pins
+* Fix via in some shift register pads
+* JTAG has a pin labeled 27 on the bottom. It is actually N/C
  

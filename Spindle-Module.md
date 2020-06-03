@@ -6,17 +6,17 @@ This is an attempt to make a standardized socket to control a wide variety of sp
 
 Here is the basic schematic. It has 4 I/O pins, Gnd, 5V and VMot. VMot is determined by the user, but is generally 12V or 24V. Ignore the right side and the names applied. That is dependent on the module function. If you need less than 4 I/O pins, use them starting at pin 4.
 
-![](http://www.buildlog.net/blog/wp-content/uploads/2020/05/spindle_module_schem.png)
+![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/sm_schm.png)
 
 ### Dimensions
 
 Here are the dimensions. The mounting hole is not connected to ground on the controller side. The side with the hole is assumed to be the board edge side. and should have most of the external connections.
 
-![](http://www.buildlog.net/blog/wp-content/uploads/2020/05/spindle_module_dims.png)
+![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/sm_layout.png)
 
-### Planned module
+### Planned modules
 
-* PWM/Laser This has a 5V PWM, Ebable and Direction signal
+* PWM/Laser This has a 5V PWM, Enable and Direction signal
 * RS485 Modbus: For use with VFDs
 * 0-10V Output: Some speed controllers use this.
 * Relay: For use with AC and DC spindles

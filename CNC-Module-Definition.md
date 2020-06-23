@@ -28,7 +28,7 @@ If you need a special voltage, like 3.3V, you will need to generate that on the 
 
 Here are the dimensions. The mounting hole is not connected to ground on the controller side. The side with the hole is assumed to be the board edge side. and should have most of the external connections.
 
-![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/dims2.png)
+![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/spindle_module_dims2.png)
 
 In general you can use both sides of the board. The space between boards is about 9mm.
 

@@ -12,13 +12,11 @@ This is an attempt to define a standard for plug in modules for small CNC machin
 
 This will allow you to design one controller and support a lot of different machines.
 
-![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/20200618_132013.jpg)
-
 ### Schematic
 
 Here is the basic schematic. It has 4 I/O pins, Gnd, 5V and VMot. VMot is determined by the user, but is generally 12V or 24V. If you need less than 4 I/O pins, use them starting at pin 1.
 
-![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/spindle_module_schem2.png)
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/06/spindle_module_schem3.png" alt="alt text" width="500">
 
 Depending on your controller, the available pins may be GPIO, input only or output only. Try to put the most complex features first (pin1) and less complex ones later. For example. If your module requires a PWM and an basic output pin, put the PWM on pin1. This will help people with limited I/O capabilities have the best chance of being able to support the most modules.
 
@@ -28,7 +26,7 @@ If you need a special voltage, like 3.3V, you will need to generate that on the 
 
 Here are the dimensions. The mounting hole is not connected to ground on the controller side. The side with the hole is assumed to be the board edge side. and should have most of the external connections.
 
-![](http://www.buildlog.net/blog/wp-content/uploads/2020/06/spindle_module_dims2.png)
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/06/spindle_module_dims3.png" alt="alt text" width="500">
 
 In general you can use both sides of the board. The space between boards is about 9mm.
 

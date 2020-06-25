@@ -31,7 +31,7 @@ If you need a special voltage, like 3.3V, you will need to generate that on the 
 
 ### Dimensions
 
-Here are the dimensions. The mounting hole is not connected to ground on the controller side. The side with the hole is assumed to be the board edge side. and should have most of the external connections.
+Here are the dimensions. The mounting hole is not connected to ground on the controller side. The opposite the 12 pin connector is assumed to be the board edge side and should have most of the external connections.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/06/spindle_module_dims3.png" alt="alt text" width="500">
 

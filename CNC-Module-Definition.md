@@ -10,7 +10,7 @@ This is an attempt to define a standard for plug in modules for small CNC machin
 - **Displays**
 - **Whatever**
 
-This will allow you to design one controller and support a lot of different machines.
+This will allow you to design one controller (motherboard) and support a lot of different machines.
 
 ### Schematic
 

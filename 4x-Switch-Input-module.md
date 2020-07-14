@@ -6,14 +6,20 @@ This module is designed to be very robust against noise and voltage spikes on (4
 
 ### Overview
 
-The switches connect to a fully isolated optocoupler. A simple switch completes the circuit from pin 1 to pin 2. This connects to optos LED to ground and activates the circuit. Simple contact switches can do this and active switches with NPN type circuits can also work.
+The switches connect to a fully isolated optocoupler. A simple switch completes the circuit from pin 1 to pin 2. This connects to optos LED to ground and activates the circuit. Simple contact switches can do this and active switches with NPN type circuits can also work. [Here is a good guide to using and debugging switches with Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki/Help-with-Switch-Problems).
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/opto_section.png" width="400">
 
 ### Simple 2 Wire Contact switches
 
+Connect one wire to ground and one to signal.
+
 ### 3 Wire Switches
 
+3 wire switches are common with DIY 3D printers. They are low cost and easy to wire. The 3 wires are +, gnd, and signal. The + and ground allow the switch to have an LED to indicate the state. Many are wired with a red (+), black (gnd), white (signal) color scheme. This is how they are hooked up.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200714_092102-scaled.jpg" width="400">
+  
 ### Proximity Switches
 
 Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but most are higher voltage with a range of 6V-30V. This module can only provide 5V. If you need to support higher voltage switches, please contact us. Most use the standard Blue (0V), Brown (+) and Black (Signal) wire colors. See the image for the wiring. (Twidec p/n LJ8A3-2-Z/BX-5V)

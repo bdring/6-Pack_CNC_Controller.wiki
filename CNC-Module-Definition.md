@@ -40,3 +40,9 @@ In general you can use both sides of the board. The space between boards is abou
 ### Module Pitch
 
 Try to put the module on a 1.30". This could allow for dual wide modules in the future.
+
+### Allowable alterations
+
+- Connectors can be place on the bottom of the module. The distance to the lower board is 11mm.
+- Longer Length. If need, you could go longer than the standard 42mm. This would extend the Module further over the edge of a standard controller. The user would need to  deal with this length.
+- Module sockets closer to the edge on controller boards. This would force the module to hang of the edge. There use would need to provide some sort of support.

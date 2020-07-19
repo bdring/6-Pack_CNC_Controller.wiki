@@ -4,3 +4,7 @@
 
 The controller uses a plug in ESP32 Dev Kit Module. There is some great information about the module types used with Grbl_ESP32 [here](https://github.com/bdring/Grbl_Esp32/wiki/ESP32-DevKit-Versions#which-devkit). The bottom line is you need a 38 pin, 2 x 19 module with male pins on the bottom side. Row spacing can be 1.0" 1.1" or 1.2"
 
+### Power Supply
+
+The recommended voltage is 12VDC - 24VDC (28VDC Max). Current should be rated for whatever your stepper drivers will need plus about 1A extra for the rest of the electronics.
+

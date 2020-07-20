@@ -1,0 +1,54 @@
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200720_090139.jpg" width="400">
+
+This can be used with spindle controller that require a 0-10V analog output voltage. It also has (2) opto isolated digital outputs that can be used for signals like direction. It has a potentiometer to adjust the output voltage. It has (3) LEDs to indicate the status of the outputs. The brightness of the LED on the spindle output pin will be proportional to the 0-10V output. It has a pluggable terminal block that can be installed horizontally or vertically.
+
+Current only the Huanyang VFD type spindles have been tested. Below are instructions for that.
+
+### Huanyang VFD Instructions.
+
+#### Set the following parameters
+
+
+| Parameter | Value | Description                                         |
+| --------- | ----- | --------------------------------------------------- |
+| PD001     | 0     | Source of on/off is external (optoos)               |
+| PD002     | 0     | Source of freq is external (0-10v)                  |
+| PD005     | 400   | Max frequency Hz (24000 RPM/ (60sec/min) = 400)     |
+| PD011     | 120   | Min Frequency (going too slow could overheat motor) |
+| PD014     | 10    | Acceleration in secs (test to optimize)             |
+| PD015     | 10    | Deceleration in secs (test to optimize)             |
+| PD023     | 1     | Reverse enabled (optional)                          |
+| PD142     | 3.7   | Max current (0.8kw=3.7, 1.5kw=7.0, 2.2kw=??)        |
+| PD070     | 0     | External speed control is 0-10V                     |
+
+
+
+
+#### Machine definition
+
+```C++
+// when used in socket #3
+#define SPINDLE_TYPE            SPINDLE_TYPE_0_10V
+#define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
+#define SPINDLE_FORWARD_PIN     GPIO_NUM_4
+#define SPINDLE_REVERSE_PIN     PIO_NUM_16
+```
+
+#### Setup
+
+The output voltage has to be tuned to 10V. It is proportional to the signal voltage which can be 3.3v or 5v PWM. Connect USB and the primary voltage (12V-24V). Connect a voltage meter to the ground and 10V terminals. With Grbl in Idle, send M3 S24000 (assuming 24000 is your max speed). Adjust the potentiometer until meter reads 10V.
+
+#### Wiring
+
+...coming soon
+You may need to move a jumper.
+
+#### Testing
+
+...coming soon
+Make sure the rotation is correct.
+
+
+
+ 
+

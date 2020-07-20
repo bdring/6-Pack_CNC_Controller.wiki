@@ -1,8 +1,27 @@
-This modules uses a [74ACT245](https://www.onsemi.com/pub/Collateral/74ACT245-D.pdf) transceiver to take a 3.3V or 5V inputs and give 5V outputs. Each of the 4 channels used can source or sinks 50mA.
+This modules uses a [74ACT245](https://www.onsemi.com/pub/Collateral/74ACT245-D.pdf) transceiver to take a 3.3V or 5V inputs and give 5V outputs. Each of the 4 channels used can source or sinks 50mA. Each circuit has an LED to indicate when the channel is on.
 
 This can be used for spindle and laser circuits, laser PWM signals and other functions.
 
 It can be used on Module #2, #3, #4 and number #5.
+
+Here is an example using Module Socket #3.
+```C++
+// Example 5V output CNC module in socket #3
+#define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
+#define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
+#define SPINDLE_DIR_PIN         GPIO_NUM_16  // 3rd channel
+#define COOLANT_MIST_PIN        GPIO_NUM_27  // 4th channel
+```
+
+Here is an example using Module Socket #5. Note: Socket #5 uses shift register pins and currently PWM is not supported on those pins
+
+```C++
+// Example (4x) 5V Buffer Output on socket #5
+#define SPINDLE_OUTPUT_PIN      I2SO(24) // No PWM
+#define SPINDLE_DIR_PIN         I2SO(25)
+#define COOLANT_MIST_PIN        I2SO(26)
+#define COOLANT_FLOOD_PIN       I2SO(27)
+```
 
 
 

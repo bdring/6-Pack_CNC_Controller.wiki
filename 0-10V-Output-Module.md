@@ -4,9 +4,9 @@ This can be used with spindle controller that require a 0-10V analog output volt
 
 Current only the Huanyang VFD type spindles have been tested. Below are instructions for that.
 
-### Huanyang VFD Instructions.
+## Huanyang VFD Instructions.
 
-#### Set the following parameters
+### Set the following parameters
 
 
 | Parameter | Value | Description                                         |
@@ -24,7 +24,7 @@ Current only the Huanyang VFD type spindles have been tested. Below are instruct
 
 
 
-#### Machine definition
+### Machine definition
 
 ```C++
 // when used in socket #3
@@ -34,16 +34,29 @@ Current only the Huanyang VFD type spindles have been tested. Below are instruct
 #define SPINDLE_REVERSE_PIN     PIO_NUM_16
 ```
 
-#### Setup
+### Setup
 
 The output voltage has to be tuned to 10V. It is proportional to the signal voltage which can be 3.3v or 5v PWM. Connect USB and the primary voltage (12V-24V). Connect a voltage meter to the ground and 10V terminals. With Grbl in Idle, send M3 S24000 (assuming 24000 is your max speed). Adjust the potentiometer until meter reads 10V.
 
-#### Wiring
+### Wiring
 
-...coming soon
-You may need to move a jumper.
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/hy_term.png" width="500">
 
-#### Testing
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200720_134442.jpg" width="500">
+
+| CNC I/O Module | VFD  | Description              |
+| -------------- | ---- | ------------------------ |
+| Grn            | ACM  | Analog Common            |
+| 0-10V          | VI   | signal voltage input     |
+| Com            | DCM  | Digital common           |
+| Out1           | FOR  | Forward Direction Signal |
+| Out2           | REV  | Reverse Direction Signal |
+
+If there is a jumper, make sure it is on the VI side. VR is for a potentiometer that is often on the control panel.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200720_135604.jpg" width="300">
+
+### Testing
 
 ...coming soon
 Make sure the rotation is correct.

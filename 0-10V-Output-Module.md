@@ -50,7 +50,7 @@ The output voltage has to be tuned to 10V. It is proportional to the signal volt
 | 0-10V          | VI   | signal voltage input     |
 | Com            | DCM  | Digital common           |
 | Out1           | FOR  | Forward Direction Signal |
-| Out2           | REV  | Reverse Direction Signal |
+| Out2           | REV  | Reverse Direction Signal (Optional) |
 
 If there is a jumper, make sure it is on the VI side. VR is for a potentiometer that is often on the control panel.
 

@@ -1,4 +1,6 @@
-This modules uses a [74ACT245](https://www.onsemi.com/pub/Collateral/74ACT245-D.pdf) transceiver to take a 3.3V or 5V inputs and give 5V outputs. Each of the 4 channels used can source or sinks 50mA. Each circuit has an LED to indicate when the channel is on.
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200720_082134.jpg" width="400">
+
+This modules uses a [74ACT245](https://www.onsemi.com/pub/Collateral/74ACT245-D.pdf) transceiver to take a 3.3V or 5V inputs and give 5V outputs. Each of the 4 channels used can source or sinks 50mA. Each circuit has an LED to indicate when the channel is on. It has a pluggable terminal block that can be plugged in horizontally or vertically.
 
 This can be used for spindle and laser circuits, laser PWM signals and other functions.
 

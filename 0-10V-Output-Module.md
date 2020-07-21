@@ -11,7 +11,7 @@ Current only the Huanyang VFD type spindles have been tested. Below are instruct
 
 | Parameter | Value | Description                                         |
 | --------- | ----- | --------------------------------------------------- |
-| PD001     | 0     | Source of on/off is external (optoos)               |
+| PD001     | 0     | Source of on/off is external (optos)                |
 | PD002     | 0     | Source of freq is external (0-10v)                  |
 | PD005     | 400   | Max frequency Hz (24000 RPM/ (60sec/min) = 400)     |
 | PD011     | 120   | Min Frequency (going too slow could overheat motor) |

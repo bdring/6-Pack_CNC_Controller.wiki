@@ -15,6 +15,8 @@ This is an RS485 CNC Module that can be used to control spindle VFDs (Variable F
 
 ###  VFD Parameters
 
+Before using the parameters must be setup per below.
+
 | Parameter | Value | Description                                                  |
 | --------- | ----- | ------------------------------------------------------------ |
 | PD001     | 2     | RS485 Control of run commands                                |

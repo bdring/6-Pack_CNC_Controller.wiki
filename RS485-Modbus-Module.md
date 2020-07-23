@@ -12,3 +12,19 @@ This is an RS485 CNC Module that can be used to control spindle VFDs (Variable F
 
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/hy_term.png" width="400">
+
+###  VFD Parameters
+
+| Parameter | Value | Description                                                  |
+| --------- | ----- | ------------------------------------------------------------ |
+| PD001     | 2     | RS485 Control of run commands                                |
+| PD002     | 2     | RS485 Control of operating frequency                         |
+| PD005     | 400   | (Hz) Maximum frequency Hz (RPM/60)                           |
+| PD011     | 120   | (Hz) Minimum frequency Hz (RPM/60) (Recommend Aircooled=120 Water=100) |
+| PD014     | 10    | Acceleration time (Test to optimize)                         |
+| PD015     | 10    | Deceleration time (Test to optimize)                         |
+| PD023     | 1     | Reverse run enabled                                          |
+| PD142     | 3.7   | Max current Amps (0.8kw=3.7 1.5kw=7.0, 2.2kw=??)             |
+| PD163     | 1     | RS485 Address                                                |
+| PD164     | 1     | RS485 Baud rate: 9600                                        |
+| PD165     | 1     | RS485 Mode: RTU, 8N1                                         |

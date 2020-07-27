@@ -27,6 +27,7 @@ Before using the parameters must be setup per below.
 | PD015     | 10    | Deceleration time (Test to optimize)                         |
 | PD023     | 1     | Reverse run enabled                                          |
 | PD142     | 3.7   | Max current Amps (0.8kw=3.7 1.5kw=7.0, 2.2kw=??)             |
+| PD143     | 2     | Motor Poles Typically 2. It is used for RPM Hz to RPM conversion |
 | PD163     | 1     | RS485 Address                                                |
 | PD164     | 1     | RS485 Baud rate: 9600                                        |
 | PD165     | 1     | RS485 Mode: RTU, 8N1                                         |

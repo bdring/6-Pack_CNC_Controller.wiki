@@ -4,11 +4,13 @@ This is an RS485 CNC Module that can be used to control spindle VFDs (Variable F
 
 ### Huanyang Wiring
 
+Use a tightly twisted pair of wires.
+
 | RS485 Module | VFD  | Description    |
 | ------------ | ---- | -------------- |
 | A            | RS-  | Low (logic 1)  |
 | B            | RS+  | High (logic 1) |
-| Gnd          | ACM  | Ground         |
+| Gnd          | N/C  | Terminate cable shield if you have one |
 
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/hy_term.png" width="400">

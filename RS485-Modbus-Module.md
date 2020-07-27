@@ -4,7 +4,7 @@ This is an RS485 CNC Module that can be used to control spindle VFDs (Variable F
 
 ### Huanyang Wiring
 
-Use a tightly twisted pair of wires.
+Ideally use 22-24awg twisted, shielded cable. If that is not available a twisted pair of wires will work for smaller machines. Ethernet cable can work too.
 
 | RS485 Module | VFD  | Description    |
 | ------------ | ---- | -------------- |

@@ -1,0 +1,49 @@
+# Using External Stepper Drivers
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/leadshine.png" width="400">
+
+### Setting the voltage
+
+Most external drivers use opto isolation for the step, direction and enable signals. Those typically require 5V. Some will also operate on 3.3V, but for best performance, they should be operated at 5V. The 6 Pack controller uses I2S drivers for those signals and can output 3.3V or 5V. This is selected by putting the Vcc jumper (center of controller) on the 5V side.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
+
+This will cause all step, direction and enable signals going to the stepper drivers to be 5V. It also affects the SPI CS signal to be 5V, but that is not used with external drivers. The I2SO(24) through I2SO(27) pins on CNC I/O Module #5 will also be 5V.
+
+- Place all 3 MS/SPI jumpers on the MS side.
+- Place the TMC5160 jumper on the default side.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+
+
+
+### Connecting the Drivers
+
+##### Hardwiring
+
+You can manually wire the drivers to the sockets. Here are the pinouts for the sockets.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/hardwire.png" width="300">
+
+##### Adapter Boards
+
+You can use [adapter boards](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/External_Driver_Adapter/V0p5) that re-route the signals to the terminal blocks. The drivers will operate with a common signal going to the negative side (default) of the optos or the positive side. Set the jumper on the adapter board for your choice for the common signal (Vcc or Gnd).
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/common_pin.png" width="400">
+
+Wire to the external driver per below. You will have to daisy chain the common signal.
+
+
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/connections.png" width="400">
+
+
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200712_090140-scaled.jpg" width="600">
+
+
+
+### Mixing Driver Types
+
+You can mix external drivers and standard StepStick style drivers, but you should not use Trinamic SPI type drivers. They send signals back to the ESP32 and the ESP32 is not compatible with the 5V Vcc setting.
+

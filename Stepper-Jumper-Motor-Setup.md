@@ -5,7 +5,7 @@ The 6 Pack controller attempts to support as many types of stepper motor drivers
 There are a few jumpers you need to set to deal with the different ways the various drivers use the control pins and the voltages they need. The jumpers set some common things across all sockets, so you are somewhat limited in the ability to mix driver types. Check the jumper settings below to see if you can mix the drivers you want.
 
 **Note:** There is more detailed information on each driver type on the Wiki.
-- Standard StepStick
+- [Standard StepStick](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 - Trinamic SPI
 - [External](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
 

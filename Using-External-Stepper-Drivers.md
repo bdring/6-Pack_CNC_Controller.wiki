@@ -6,6 +6,8 @@
 
 Most external drivers use opto isolation for the step, direction and enable signals. Those typically require 5V. Some will also operate on 3.3V, but for best performance, they should be operated at 5V. The 6 Pack controller uses I2S drivers for those signals and can output 3.3V or 5V. This is selected by putting the Vcc jumper (center of controller) on the 5V side.
 
+**Note:** The 5V power is derived from the controller's main power input terminal block, so that must always be on when in use, even if the ESP32 is power via USB. 
+
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
 
 This will cause all step, direction and enable signals going to the stepper drivers to be 5V. It also affects the SPI CS signal to be 5V, but that is not used with external drivers. The I2SO(24) through I2SO(27) pins on CNC I/O Module #5 will also be 5V.

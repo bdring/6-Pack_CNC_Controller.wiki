@@ -35,7 +35,7 @@ Socket #2 can be used
 #define SPINDLE_TYPE            SPINDLE_TYPE_10V
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_4
-#define SPINDLE_REVERSE_PIN     PIO_NUM_16
+#define SPINDLE_REVERSE_PIN     GPIO_NUM_16
 ```
 
 ```C++

@@ -35,6 +35,11 @@ Before using the parameters must be setup per below.
 | PD165     | 1     | RS485 Mode: RTU, 8N1                                         |
 
 ### Machine Definition Examples
+
+Socket #1 cannot be used because all pins are input only
+
+Socket #2 should work...not tested yet. (waiting for V1p1 hardware)
+
 ```C++
 // RS485 Modbus In socket #3
 #define SPINDLE_TYPE            SPINDLE_TYPE_HUANYANG // sets default...double check $Spindle/Type setting
@@ -42,3 +47,13 @@ Before using the parameters must be setup per below.
 #define HUANYANG_RTS_PIN        GPIO_NUM_4
 #define HUANYANG_RXD_PIN        GPIO_NUM_16
 ```
+
+```C++
+// RS485 Modbus In socket #4
+#define SPINDLE_TYPE            SPINDLE_TYPE_HUANYANG // sets default...double check $Spindle/Type setting
+#define HUANYANG_TXD_PIN        GPIO_NUM_14
+#define HUANYANG_RTS_PIN        GPIO_NUM_13
+#define HUANYANG_RXD_PIN        GPIO_NUM_15
+```
+
+Socket # 5 cannot be used because all pins are output only.

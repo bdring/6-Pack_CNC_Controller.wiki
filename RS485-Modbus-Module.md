@@ -33,3 +33,12 @@ Before using the parameters must be setup per below.
 | PD163     | 1     | RS485 Address                                                |
 | PD164     | 1     | RS485 Baud rate: 9600                                        |
 | PD165     | 1     | RS485 Mode: RTU, 8N1                                         |
+
+### Machine Definition Examples
+```C++
+// RS485 Modbus In socket #3
+#define SPINDLE_TYPE            SPINDLE_TYPE_HUANYANG // sets default...double check $Spindle/Type setting
+#define HUANYANG_TXD_PIN        GPIO_NUM_26
+#define HUANYANG_RTS_PIN        GPIO_NUM_4
+#define HUANYANG_RXD_PIN        GPIO_NUM_16
+```

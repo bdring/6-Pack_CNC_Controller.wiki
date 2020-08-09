@@ -26,13 +26,27 @@ Current only the Huanyang VFD type spindles have been tested. Below are instruct
 
 ### Machine definition
 
+Socket #1 cannot be used (inputs only)
+
+Socket #2 can be used
+
 ```C++
 // when used in socket #3
-#define SPINDLE_TYPE            SPINDLE_TYPE_0_10V
+#define SPINDLE_TYPE            SPINDLE_TYPE_10V
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_4
 #define SPINDLE_REVERSE_PIN     PIO_NUM_16
 ```
+
+```C++
+// when used in socket #4
+#define SPINDLE_TYPE            SPINDLE_TYPE_10V
+#define SPINDLE_OUTPUT_PIN      GPIO_NUM_14
+#define SPINDLE_FORWARD_PIN     GPIO_NUM_13
+#define SPINDLE_REVERSE_PIN     GPIO_NUM_15
+```
+
+Socket $5 cannot be used (no PWM)
 
 ### Setup
 

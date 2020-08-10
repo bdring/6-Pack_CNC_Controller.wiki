@@ -17,6 +17,6 @@
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200711_133020.jpg" width="300">
 
-### RC Servo and BESC(on order)
+### RC Servo and BESC
 
-<img src="https://user-images.githubusercontent.com/189677/89124996-cc8efc00-d4a0-11ea-9d17-21cf54ff30ea.png" width="300">
+<img src="https://user-images.githubusercontent.com/189677/89815861-1b750b00-db0b-11ea-9edd-87b997e162f7.jpg" width="300">

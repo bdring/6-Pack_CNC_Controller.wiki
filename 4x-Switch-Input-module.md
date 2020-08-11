@@ -26,6 +26,10 @@ Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but 
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200714_091327-scaled.jpg" width="400">
 
+### How terminal blocks map to the I/O numbers.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/switch_nums.png" width="400">
+
 ### Example Machine Definitions
 
 ```C++

@@ -6,7 +6,7 @@ This module is designed to be very robust against noise and voltage spikes on (4
 
 ### Overview
 
-The switches connect to a fully isolated optocoupler. A simple switch completes the circuit from pin 1 to pin 2. This connects to optos LED to ground and activates the circuit. Simple contact switches can do this and active switches with NPN type circuits can also work. [Here is a good guide to using and debugging switches with Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki/Help-with-Switch-Problems).
+The switches connect to a fully isolated optocoupler. A simple switch completes the circuit from pin 1 to pin 2. This connects the opto's LED to ground and activates the circuit. Simple contact switches can do this and active switches with NPN type circuits can also work. [Here is a good guide to using and debugging switches with Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki/Help-with-Switch-Problems).
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/opto_section.png" width="400">
 
@@ -37,12 +37,11 @@ Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but 
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
-#define A_LIMIT_PIN             GPIO_NUM_34
-#define B_LIMIT_PIN             GPIO_NUM_39
-#define C_LIMIT_PIN             GPIO_NUM_36
+#define X2_LIMIT_PIN             GPIO_NUM_34 // second x limit switch
 ```
 
-It can be used on CNC I/O Module Sockets #2,#3,& #4
+
+This module can be used on CNC I/O Module Sockets #2,#3,& #4
 
 It cannot be used on CNC I/O Module Socket #5, because those are output only pins.
 

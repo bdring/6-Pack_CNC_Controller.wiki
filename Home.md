@@ -2,10 +2,23 @@ Welcome to the 6-Pack_CNC_Controller wiki!
 
 <img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_120633.jpg" width="600">
 
-* [CNC I/O Module Definition](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-Module-Definition)
-  * [4x Switch Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module)
-  * [Relay Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module)
-  * RS485 Spindle Module
-  * 0-10V Spindle Speed Control Module
-  * 4x 5V Buffered Output Module
+### Basic Setup
+
+* [ESP32 and Power Supply](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Setup)
+* [Jumpers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+
+### Motor Drivers
+
+* [Standard Stepper Motor Plugin Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
+* Trinamic SPI Stepper Drivers
+* [External Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
+
+
+### CNC I/O Modules
+
+* Design
+  * [Design Spec](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-Module-Definition)
+  * [I/O Pin Map for all 6 Pack Sockets](https://github.com/bdring/6-Pack_CNC_Controller/wiki/6-Pack-CNC-I-O-Module-Layout)
+* Existing Modules
+  * [List of Existing CNC I/O Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-I-O-Module-List)
 

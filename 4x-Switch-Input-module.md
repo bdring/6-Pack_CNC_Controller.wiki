@@ -45,6 +45,15 @@ This module can be used on CNC I/O Module Sockets #2,#3,& #4
 
 It cannot be used on CNC I/O Module Socket #5, because those are output only pins.
 
+### Settings
+
+In the open state, the signal is low. In the closed state the signal is high. The setting for N.O switches would be...
+
+- $Limits/Invert=Off
+- $Probe/Invert=Off
+
+If the signal are inverted from what you want adjust these settings.
+
 ### Source Files 
 [Github Repo](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/4x_Opto_Input).
 

@@ -1,3 +1,5 @@
+This is a list of all existing CNC I/O modules. Click on on the links to go to a full page for specific module. Each module list which sockets can be used and the machine definitions required for those sockets.
+
 ### [4x Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module) (limit switches, probes, buttons, etc)
 <img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_131716.jpg" width="300">
 
@@ -21,7 +23,13 @@
 
 <img src="https://user-images.githubusercontent.com/189677/89815861-1b750b00-db0b-11ea-9edd-87b997e162f7.jpg" width="300">
 
-Working on...
+Working on...Thinking about...Heard about
 - Plasma THC (Torch Height Control)
 - Dynamixel Servo
 - LCD / MPG (Pendant)
+- DC Servo Motor
+- 5V Power Supply (allows controller designs with less circuitry)
+- JTAG (Easy to add JTAG debugging)
+- Solid State Relays
+- Higher voltage inputs (for 6V-30V proximity switches)
+ 

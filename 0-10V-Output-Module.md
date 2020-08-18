@@ -74,7 +74,8 @@ If there is a jumper, make sure it is on the VI side. VR is for a potentiometer 
 
 Make sure the rotation of the spindle is correct. It is is not, see your manual on how to fix it.
 
-
-
+### Source Files
+- [Github](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/0_10V_Spindle)
+- [Schematic](https://github.com/bdring/6-Pack_CNC_Controller/blob/master/CNC_IO_Modules/0_10V_Spindle/V1p1/CNC_Module_10V_Spindle_V1p1.pdf)
  
 

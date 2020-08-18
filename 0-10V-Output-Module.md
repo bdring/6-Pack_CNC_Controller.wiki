@@ -26,6 +26,8 @@ Current only the Huanyang VFD type spindles have been tested. Below are instruct
 
 ### Machine definition
 
+***Note:** This module uses the VMot voltage. VMot should not exceed 32V is you install this module.
+
 Socket #1 cannot be used (inputs only)
 
 Socket #2 can be used

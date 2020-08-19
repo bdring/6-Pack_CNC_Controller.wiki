@@ -1,4 +1,4 @@
-Welcome to the 6-Pack_CNC_Controller wiki!
+# Welcome to the 6-Pack_CNC_Controller wiki!
 
 <img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_120633.jpg" width="600">
 
@@ -6,6 +6,7 @@ Welcome to the 6-Pack_CNC_Controller wiki!
 
 * [ESP32 and Power Supply](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Setup)
 * [Jumpers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+* [Example Machine Definitions](https://github.com/bdring/6-Pack_CNC_Controller/blob/master/machine_defs/6_pack_trinamic_5160_XXYYZ_input1_relay3_V1.h) (will add more as they are created for people)
 
 ### Motor Drivers
 

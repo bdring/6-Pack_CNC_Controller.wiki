@@ -23,3 +23,5 @@
 * Existing Modules
   * [List of Existing CNC I/O Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-I-O-Module-List)
 
+### Programming The Firmware
+ - [See the firmware wiki](https://github.com/bdring/Grbl_Esp32/wiki)

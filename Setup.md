@@ -8,3 +8,13 @@ The controller uses a plug in ESP32 Dev Kit Module. There is some great informat
 
 The recommended voltage is 12VDC - 24VDC (28VDC Max). Current should be rated for whatever your stepper drivers will need plus about 1A extra for the rest of the electronics.
 
+### Stepper Motor Setup
+
+- [Jumper Setup]{https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+- [Standard Driver Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
+- [Trinamic Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)
+- [External Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
+
+### CNC I/O Modules
+
+- [List of Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-I-O-Module-List) Click through to see deatils on each one.

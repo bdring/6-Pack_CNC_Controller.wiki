@@ -10,7 +10,7 @@ The recommended voltage is 12VDC - 24VDC (28VDC Max). Current should be rated fo
 
 ### Stepper Motor Setup
 
-- [Jumper Setup]{https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+- [Jumper Setup](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
 - [Standard Driver Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 - [Trinamic Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)
 - [External Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)

@@ -13,6 +13,7 @@
 * [Standard Stepper Motor Plugin Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 * [Trinamic SPI Stepper Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)
 * [External Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
+* UART type motors like TMC2209 are not supported yet.
 
 
 ### CNC I/O Modules

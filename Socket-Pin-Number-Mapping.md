@@ -1,0 +1,79 @@
+### Stepper Motor Pin mapping 1-6 Right to Left
+
+Note: On schematic 123456 is labeled XYZABC, but letter may be assigned to any socket .
+
+```C++
+// Motor Socket #1 (Left End)
+Disable           I2SO(0)
+Direction         I2SO(1)
+Step              I2SO(2)
+MS3               I2SO(3)
+
+// Motor Socket #2 
+Disable           I2SO(4)
+Direction         I2SO(5)
+Step              I2SO(7)
+MS3               I2SO(6)
+
+// Motor Socket #3
+Disable           I2SO(8)
+Direction         I2SO(9)
+Step              I2SO(11)
+MS3               I2SO(10)
+
+// Motor Socket #4
+Disable           I2SO(12)
+Direction         I2SO(13)
+Step              I2SO(15)
+MS3               I2SO(14)
+
+// Motor Socket #5
+Disable           I2SO(16)
+Direction         I2SO(17)
+Step              I2SO(18)
+MS3               I2SO(19)
+
+// Motor Socket #6
+Disable           I2SO(20)
+Direction         I2SO(21)
+Step              I2SO(23)
+MS3               I2SO(22)
+
+
+
+### CNC I/O Module Pin Mapping
+
+```C++
+// Socket #1
+// #1 GPIO_NUM_33 
+// #2 GPIO_NUM_32
+// #3 GPIO_NUM_35 (input only)
+// #4 GPIO_NUM_34 (input only)
+
+
+// Socket #2
+// #1 GPIO_NUM_2
+// #2 GPIO_NUM_25
+// #3 GPIO_NUM_39 (input only)
+// #4 GPIO_NUM_36 (input only)
+
+// Socket #3
+// #1 GPIO_NUM_26
+// #2 GPIO_NUM_4
+// #3 GPIO_NUM_16
+// #4 GPIO_NUM_27
+
+
+// Socket #4
+// #1 GPIO_NUM_14
+// #2 GPIO_NUM_13
+// #3 GPIO_NUM_15
+// #4 GPIO_NUM_12
+
+
+// Socket #5
+// #1 GPIO_NUM_24  (output only)
+// #2 GPIO_NUM_25  (output only)
+// #3 GPIO_NUM_26  (output only)
+// #4 GPIO_NUM_27  (output only)
+```

@@ -32,4 +32,6 @@ Working on...Thinking about...Heard about
 - JTAG (Easy to add JTAG debugging)
 - Solid State Relays
 - Higher voltage inputs (for 6V-30V proximity switches)
+- Expansion Module (Adds More sockets)
+- Breadboard Module (perf board style)
  

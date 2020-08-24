@@ -16,6 +16,7 @@ Here is an example using Module Socket #3.
 ```
 
 Here is an example using Module Socket #5. Note: Socket #5 uses shift register pins and currently PWM is not supported on those pins
+**Note:** The shift registers can start in an random state for about a second at turn on. Looking for a solution to this. 
 
 ```C++
 // Example (4x) 5V Buffer Output on socket #5

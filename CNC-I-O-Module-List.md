@@ -25,13 +25,14 @@ This is a list of all existing CNC I/O modules. Click on on the links to go to a
 
 Working on...Thinking about...Heard about
 - Plasma THC (Torch Height Control)
-- Dynamixel Servo
+- Dynamixel Servo ([design complete](https://github.com/bdring/6-Pack_CNC_Controller/issues/26))
 - LCD / MPG (Pendant)
 - DC Servo Motor
-- 5V Power Supply (allows controller designs with less circuitry)
+- 5V Power Supply (puts 5V onot the main controller. Allows controller designs with less circuitry)
+- Adjustable P/S if you need a custom voltage derived from VMot.
 - JTAG (Easy to add JTAG debugging)
 - Solid State Relays
 - Higher voltage inputs (for 6V-30V proximity switches)
 - Expansion Module (Adds More sockets)
-- Breadboard Module (perf board style)
+- Breadboard Module (perf board style) ([design complete](https://github.com/bdring/6-Pack_CNC_Controller/issues/27))
  

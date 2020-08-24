@@ -52,7 +52,12 @@ Socket $5 cannot be used (no PWM)
 
 ### Setup
 
-The output voltage has to be tuned to 10V. It is proportional to the signal voltage which can be 3.3v or 5v PWM. Connect USB and the primary voltage (12V-24V). Connect a voltage meter to the ground and 10V terminals. With Grbl in Idle, send M3 S24000 (assuming 24000 is your max speed). Adjust the potentiometer until meter reads 10V.
+Make sure the following settings  are correct
+
+- $Spindle/Type=10V
+- $GCode/MaxS=24000  (your max RPM)
+
+The output voltage has to be tuned to 10V. Connect USB and the primary voltage (12V-24V). Connect a voltage meter to the ground and 10V terminals. With Grbl in Idle, send M3 S24000 (assuming 24000 is your max speed). Adjust the potentiometer until meter reads 10V.
 
 ### Wiring
 

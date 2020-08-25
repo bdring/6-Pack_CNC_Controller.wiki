@@ -45,6 +45,10 @@ This module can be used on CNC I/O Module Sockets #2,#3,& #4
 
 It cannot be used on CNC I/O Module Socket #5, because those are output only pins.
 
+### Board Assembly
+
+The boards for sale on [Tindie](https://www.tindie.com/products/33366583/4x-input-cnc-io-module/) need to have the terminal blocks and header soldered. Start by joining the tall terminal blocks to the short terminal blocks. They have tabs and grooves that link them. See the pictures above.
+
 ### Settings
 
 In the open state, the signal is low. In the closed state the signal is high. The setting for N.O switches would be...

@@ -2,6 +2,14 @@
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/leadshine.png" width="400">
 
+### Assembly
+
+The boards are so simple, I don't want to raise the price and lead time by getting them assembled. 
+
+Assemble as shown. It is easiest if you solder the 3 pin connector before the 8 pin connectors.
+
+<img src="https://user-images.githubusercontent.com/189677/91339544-419dda80-e79c-11ea-9270-7b544aa2c737.jpg" width="300">
+
 ### Setting the voltage
 
 Most external drivers use opto isolation for the step, direction and enable signals. Those typically require 5V. Some will also operate on 3.3V, but for best performance, they should be operated at 5V. The 6 Pack controller uses I2S drivers for those signals and can output 3.3V or 5V. This is selected by putting the Vcc jumper (center of controller) on the 5V side.

@@ -49,31 +49,48 @@ MS3               I2SO(22)
 // #2 GPIO_NUM_32
 // #3 GPIO_NUM_35 (input only)
 // #4 GPIO_NUM_34 (input only)
-
+// #5 GPIO_NUM_14
+// #6 GPIO_NUM_13
+// #7 GPIO_NUM_15
+// #8 GPIO_NUM_12
 
 // Socket #2
 // #1 GPIO_NUM_2
 // #2 GPIO_NUM_25
 // #3 GPIO_NUM_39 (input only)
 // #4 GPIO_NUM_36 (input only)
+// #5 GPIO_NUM_14
+// #6 GPIO_NUM_13
+// #7 GPIO_NUM_15
+// #8 GPIO_NUM_12
 
 // Socket #3
 // #1 GPIO_NUM_26
 // #2 GPIO_NUM_4
 // #3 GPIO_NUM_16
 // #4 GPIO_NUM_27
-
+// #5 GPIO_NUM_14
+// #6 GPIO_NUM_13
+// #7 GPIO_NUM_15
+// #8 GPIO_NUM_12
 
 // Socket #4
 // #1 GPIO_NUM_14
 // #2 GPIO_NUM_13
 // #3 GPIO_NUM_15
 // #4 GPIO_NUM_12
-
+// #5 GPIO_NUM_14
+// #6 GPIO_NUM_13
+// #7 GPIO_NUM_15
+// #8 GPIO_NUM_12
 
 // Socket #5
 // #1 GPIO_NUM_24  (output only)
 // #2 GPIO_NUM_25  (output only)
 // #3 GPIO_NUM_26  (output only)
 // #4 GPIO_NUM_27  (output only)
+// #5 GPIO_NUM_14
+// #6 GPIO_NUM_13
+// #7 GPIO_NUM_15
+// #8 GPIO_NUM_12
 ```

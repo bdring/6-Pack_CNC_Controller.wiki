@@ -38,10 +38,18 @@ Disable           I2SO(20)
 Direction         I2SO(21)
 Step              I2SO(23)
 MS3               I2SO(22)
-
+```
 
 
 ### CNC I/O Module Pin Mapping
+
+Here is a view of the board for reference.
+
+<img src="https://user-images.githubusercontent.com/189677/91324893-30e36980-e788-11ea-90de-1b97227ff426.png" width="900">
+
+Here is a module
+
+<img src="https://user-images.githubusercontent.com/189677/91325133-7142e780-e788-11ea-8bf5-f95a1b2462aa.png" width="300">
 
 ```C++
 // Socket #1

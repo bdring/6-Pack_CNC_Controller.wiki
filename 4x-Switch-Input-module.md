@@ -32,17 +32,25 @@ Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but 
 
 ### Example Machine Definitions
 
+This module can be used on CNC I/O Module Sockets #1,#2,#3,& #4
+
+Examples
+
 ```C++
 // 4x Switch input module on CNC I/O module Socket #1
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
-#define X2_LIMIT_PIN             GPIO_NUM_34 // second x limit switch
+#define X2_LIMIT_PIN            GPIO_NUM_34 // second x limit switch
 ```
 
-
-This module can be used on CNC I/O Module Sockets #2,#3,& #4
-
+```C++
+// 4x Switch Input module  in socket #2
+#define CONTROL_RESET_PIN           GPIO_NUM_2
+#define CONTROL_FEED_HOLD_PIN       GPIO_NUM_25
+#define CONTROL_CYCLE_START_PIN     GPIO_NUM_39
+#define CONTROL_SAFETY_DOOR_PIN     GPIO_NUM_36
+```
 It cannot be used on CNC I/O Module Socket #5, because those are output only pins.
 
 ### Board Assembly

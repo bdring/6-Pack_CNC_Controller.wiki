@@ -51,7 +51,17 @@ Wire to the external driver per below. You will have to daisy chain the common s
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200712_090140-scaled.jpg" width="600">
 
+### Inverted Signals
 
+Many drivers that use opto isolators require an inverted signal. This is because the optos invert the signal. There are 2 ways to do this on most drivers.
+
+You can invert the step and direction pulses with the $Stepper/StepInvert=XYZABC setting (set only the letters you want inverted. The direction signal can also be inverted with $Stepper/DirInvert=XYZABC.
+
+A second, and possibly better, way it to change the wiring from common cathode (-) to common anode (+).
+
+
+<img src="https://user-images.githubusercontent.com/189677/91583070-4a1a2080-e916-11ea-8237-a6aff2fb2258.png" width="400">
+<img src="https://user-images.githubusercontent.com/189677/91583084-4e463e00-e916-11ea-9b2b-9b46ba4f9fb6.png" width="400">
 
 ### Mixing Driver Types
 

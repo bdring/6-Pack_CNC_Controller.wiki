@@ -1,25 +1,28 @@
 This is a list of all existing CNC I/O modules. Click on on the links to go to a full page for specific module. Each module list which sockets can be used and the machine definitions required for those sockets.
 
-### [4x Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module) (limit switches, probes, buttons, etc)
+### [4x Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module) (limit switches, probes, buttons, etc) [Buy on Tindie](https://www.tindie.com/products/33366583/4x-input-cnc-io-module/)
 <img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_131716.jpg" width="300">
 
-### [Relay Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module) (AC and DC Spindles, Coolant, Vacuums, Valves, etc)
+### [Relay Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module) (AC and DC Spindles, Coolant, Vacuums, Valves, etc) [Buy on Tindie](https://www.tindie.com/products/21161/)
 
 <img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_132713.jpg" width="300">
 
-### [5V Output Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module) (PWM Spindle Control, Lasers, External Relays)
+### [5V Output Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module) (PWM Spindle Control, Lasers, External Relays) [Buy on Tindie](https://www.tindie.com/products/21163/)
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200711_132253.jpg" width="300">
 
-### [0-10V Spindle Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/0-10V-Output-Module) (0-10V Spindle Control)
+### [0-10V Spindle Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/0-10V-Output-Module) (0-10V Spindle Control) [Buy on Tindie](https://www.tindie.com/products/21165/)
+
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200720_090139.jpg" width="300">
 
-### [RS485 Modbus Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/RS485-Modbus-Module) (VFD Based Spindles)
+### [RS485 Modbus Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/RS485-Modbus-Module) (VFD Based Spindles) [Buy on Tindie](https://www.tindie.com/products/21162/)
+
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200711_133020.jpg" width="300">
 
-### [RC Servo and BESC](https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module) (Spindles using Brushless RC Motors)
+### [RC Servo and BESC](https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module) (Spindles using Brushless RC Motors) [Buy on Tindie](https://www.tindie.com/products/21166/)
+
 
 <img src="https://user-images.githubusercontent.com/189677/89815861-1b750b00-db0b-11ea-9edd-87b997e162f7.jpg" width="300">
 

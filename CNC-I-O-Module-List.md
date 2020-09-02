@@ -24,8 +24,10 @@ This is a list of all existing CNC I/O modules. Click on on the links to go to a
 <img src="https://user-images.githubusercontent.com/189677/89815861-1b750b00-db0b-11ea-9edd-87b997e162f7.jpg" width="300">
 
 Working on...Thinking about...Heard about
+- 4x High Current FETs ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/30))
+- Breadboard Module (perf board style) ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/27))
+- Dynamixel Servo ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/26))
 - Plasma THC (Torch Height Control)
-- Dynamixel Servo ([design complete](https://github.com/bdring/6-Pack_CNC_Controller/issues/26))
 - LCD / MPG (Pendant)
 - DC Servo Motor
 - 5V Power Supply (puts 5V onot the main controller. Allows controller designs with less circuitry)
@@ -34,5 +36,5 @@ Working on...Thinking about...Heard about
 - Solid State Relays
 - Higher voltage inputs (for 6V-30V proximity switches)
 - Expansion Module (Adds More sockets)
-- Breadboard Module (perf board style) ([design complete](https://github.com/bdring/6-Pack_CNC_Controller/issues/27))
+
  

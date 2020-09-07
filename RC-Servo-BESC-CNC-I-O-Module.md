@@ -17,7 +17,7 @@ This module allows control of up to (4) RC Servos. You can also connect a BESC (
 Example machine definition 
 
 ```C++
-// BESC on #1 on A,B,& C axis RC Servos on pins 2,3,& 4.
+// For Module Socket #3 BESC on #1 on A,B,& C axis RC Servos on pins 2,3,& 4.
 #define SPINDLE_TYPE            SPINDLE_TYPE_BESC // Default...Be sure to set $Spindle/Type=BESC
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 

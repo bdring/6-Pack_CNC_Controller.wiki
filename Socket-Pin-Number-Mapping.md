@@ -93,10 +93,10 @@ Here is a module
 // #8 GPIO_NUM_12
 
 // Socket #5
-// #1 GPIO_NUM_24  (output only)
-// #2 GPIO_NUM_25  (output only)
-// #3 GPIO_NUM_26  (output only)
-// #4 GPIO_NUM_27  (output only)
+// #1 I2SO(24)  (output only)
+// #2 I2SO(25)  (output only)
+// #3 I2SO26)  (output only)
+// #4 I2SO(27)  (output only)
 // #5 GPIO_NUM_14
 // #6 GPIO_NUM_13
 // #7 GPIO_NUM_15

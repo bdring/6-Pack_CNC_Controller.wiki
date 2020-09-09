@@ -21,13 +21,18 @@ This is a list of all existing CNC I/O modules. Click on on the links to go to a
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200711_133020.jpg" width="300">
 
-### [RC Servo and BESC](https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module) (Spindles using Brushless RC Motors) [Buy on Tindie](https://www.tindie.com/products/21166/)
+### [RC Servo and BESC Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module) (Spindles using Brushless RC Motors) [Buy on Tindie](https://www.tindie.com/products/21166/)
 
 
 <img src="https://user-images.githubusercontent.com/189677/89815861-1b750b00-db0b-11ea-9edd-87b997e162f7.jpg" width="300">
 
+
+### [Quad MOSFET Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module) (Control High Current Devices)
+
+<img src="https://user-images.githubusercontent.com/189677/92537133-fefaea00-f200-11ea-8a42-2a3099175c06.jpg" width="300">
+
+
 Working on...Thinking about...Heard about
-- 4x High Current FETs ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/30))
 - Breadboard Module (perf board style) ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/27))
 - Dynamixel Servo ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/26))
 - Plasma THC (Torch Height Control)

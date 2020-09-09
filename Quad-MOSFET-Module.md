@@ -23,7 +23,7 @@ Here is an example using Module Socket #3.
 #define USER_DIGITAL_PIN_2     GPIO_NUM_27
 ```
 
-Here is an example using Module Socket #3.
+Here is an example using Module Socket #4.
 ```C++
 // Socket #4
 #define COOLANT_MIST_PIN       GPIO_NUM_14

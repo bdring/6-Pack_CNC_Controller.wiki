@@ -1,9 +1,15 @@
 ## Quad MOSFET Module
 
 
-This module has (4) medium current MOSFETS. It is designed to control things like small solenoids and solenoid operated valves. Each MOSFET is rated to over 10A, but it the input power terminal block is only rated to about 8A. The MOSFETs are safe to use with inductive loads. Each circuit have an LED indicator to show when it is activated. You can use them with on/off or PWM signals.
+This module has (4) [On Semi NCV8403A](https://www.onsemi.com/pub/Collateral/NCV8403-D.PDF) MOSFETs. It is designed to control things like small solenoids and solenoid operated valves. Each circuit has an LED indicator to show when it is activated. You can use them with on/off or PWM signals.
+
+- Input Terminals: 8A Continuous
+- Output Terminals: 8A Continuous
+- MOSFET Rating: 42V 10A (Inductive load protected)
 
 <img src="https://user-images.githubusercontent.com/189677/92537133-fefaea00-f200-11ea-8a42-2a3099175c06.jpg" width="400">
+
+<img src="https://user-images.githubusercontent.com/189677/92543840-1ababc00-f212-11ea-96d8-02942543e411.jpg" width="400">
 
 
 The central (2) terminal block is used for the power. The plug in mate can be oriented so the wires come in the top or either side. There are + and - terminals for each load.

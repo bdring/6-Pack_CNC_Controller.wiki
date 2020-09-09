@@ -20,7 +20,7 @@
 
 * Design
   * [Design Spec](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-Module-Definition)
-  * [I/O Pin Map for all 6 Pack Sockets](https://github.com/bdring/6-Pack_CNC_Controller/wiki/6-Pack-CNC-I-O-Module-Layout)
+  * [I/O Pin Map for all 6 Pack Sockets](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping)
 * Existing Modules
   * [List of Existing CNC I/O Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-I-O-Module-List)
 

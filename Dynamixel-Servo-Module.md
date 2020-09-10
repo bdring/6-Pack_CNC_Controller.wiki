@@ -1,0 +1,12 @@
+## Dynamixel Servo Module
+
+This module allows you to control Dynamixel Robot servos. These servos are very strong and accurate for their size. The are controlled via a 3 wire bus. You can control over 200 servos on a signal bus. The servos also have feedback for position. When Grbl is in Idle mode and motors disabled you can move the servos and Grbl will update the current position. 
+
+They can be used for any axis. You map a range of motion in Grbl_ESP32 to a range of motion on the servo.
+
+<img src="https://user-images.githubusercontent.com/189677/92536018-387e2600-f1fe-11ea-9482-d682be36b951.jpg" width="400">
+
+<img src="https://user-images.githubusercontent.com/189677/92671216-49e93000-f2db-11ea-8605-ee1b022e64ec.jpg" width="400">
+
+<img src="https://user-images.githubusercontent.com/189677/92671229-5077a780-f2db-11ea-819d-fc63f6a1e0c4.jpg" width="400">
+

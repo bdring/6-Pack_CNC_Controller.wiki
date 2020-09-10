@@ -15,11 +15,13 @@ Here is an example using Module Socket #3.
 #define COOLANT_MIST_PIN        GPIO_NUM_27  // 4th channel
 ```
 
+```C++
 // 5V Output Module in Socket #4
 #define USER_DIGITAL_PIN_1      GPIO_NUM_14
 #define USER_DIGITAL_PIN_2      GPIO_NUM_13
 #define USER_DIGITAL_PIN_3      GPIO_NUM_15
 #define USER_DIGITAL_PIN_4      GPIO_NUM_12
+```
 
 Here is an example using Module Socket #5. Note: Socket #5 uses shift register pins and currently PWM is not supported on those pins
 **Note:** The shift registers can start in an random state for about a second at turn on. Looking for a solution to this. 

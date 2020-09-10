@@ -12,3 +12,21 @@ Power can come from either the controller or externally. The is a switch to sele
 
 <img src="https://user-images.githubusercontent.com/189677/92671216-49e93000-f2db-11ea-8605-ee1b022e64ec.jpg" width="400">
 
+## Example Machine Definitions
+
+```C++
+// Dynamixel Servo Module In Socket #3
+#define DYNAMIXEL_RXD           GPIO_NUM_26
+#define DYNAMIXEL_RTS           GPIO_NUM_4
+#define DYNAMIXEL_TXD           GPIO_NUM_16
+#define A_SERVO_PIN             GPIO_PIN_27
+
+
+#define X_DYNAMIXEL_ID          1 // protocol ID
+#define Y_DYNAMIXEL_ID          2 // protocol ID
+#define Z_DYNAMIXEL_ID          3 // protocol ID
+
+#define A_SERVO_CAL_MIN               1.0       // calibration factor for the minimum PWM duty
+#define A_SERVO_CAL_MAX               1.0       // calibration factor for the maximum PWM duty
+```
+

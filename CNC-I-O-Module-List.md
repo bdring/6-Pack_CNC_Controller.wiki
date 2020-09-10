@@ -35,9 +35,12 @@ This is a list of all existing CNC I/O modules. Click on on the links to go to a
 
 <img src="https://user-images.githubusercontent.com/189677/92670235-31781600-f2d9-11ea-892e-3bdbe9f78392.jpg" width="300">
 
+### [Dynamixel Servo Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module) (Control Dynamixel Servos)
+
+<img src="https://user-images.githubusercontent.com/189677/92536018-387e2600-f1fe-11ea-9482-d682be36b951.jpg" width="400">
 
 Working on...Thinking about...Heard about
-- Dynamixel Servo ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/26))
+
 - Plasma THC (Torch Height Control)
 - LCD / MPG (Pendant)
 - DC Servo Motor

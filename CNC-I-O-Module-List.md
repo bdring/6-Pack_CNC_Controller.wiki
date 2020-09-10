@@ -31,9 +31,12 @@ This is a list of all existing CNC I/O modules. Click on on the links to go to a
 
 <img src="https://user-images.githubusercontent.com/189677/92537133-fefaea00-f200-11ea-8a42-2a3099175c06.jpg" width="300">
 
+### [Prototype Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Prototype-CNC-IO-Module) (Build and test your own module)
+
+<img src="https://user-images.githubusercontent.com/189677/92670235-31781600-f2d9-11ea-892e-3bdbe9f78392.jpg" width="300">
+
 
 Working on...Thinking about...Heard about
-- Breadboard Module (perf board style) ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/27))
 - Dynamixel Servo ([On Order](https://github.com/bdring/6-Pack_CNC_Controller/issues/26))
 - Plasma THC (Torch Height Control)
 - LCD / MPG (Pendant)

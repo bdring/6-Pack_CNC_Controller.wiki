@@ -53,6 +53,30 @@ Examples
 ```
 It cannot be used on CNC I/O Module Socket #5, because those are output only pins.
 
+### Posible Inputs
+
+```C++
+#define X_LIMIT_PIN   
+#define Y_LIMIT_PIN     
+#define Z_LIMIT_PIN   
+#define A_LIMIT_PIN  
+#define B_LIMIT_PIN
+#define C_LIMIT_PIN
+
+#define PROBE_PIN     
+
+#define CONTROL_CYCLE_START
+#define CONTROL_SAFETY_DOOR_PIN
+#define CONTROL_RESET_PIN
+#define CONTROL_FEED_HOLD_PIN
+
+// advanced users only! See https://github.com/bdring/Grbl_Esp32/wiki/Macro-Button-Feature
+#define MACRO_BUTTON_1_PIN
+#define MACRO_BUTTON_2_PIN
+#define MACRO_BUTTON_3_PIN
+#define MACRO_BUTTON_4_PIN
+```
+
 ### Board Assembly
 
 The boards for sale on [Tindie](https://www.tindie.com/products/33366583/4x-input-cnc-io-module/) need to have the terminal blocks and header soldered. Start by joining the tall terminal blocks to the short terminal blocks. They have tabs and grooves that link them. See the pictures above.

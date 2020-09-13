@@ -6,7 +6,7 @@ Trinamic SPI Drivers are state of the art stepper motor drivers. The have so man
 
 We recommend the the BigTreeTech brand.
 * TMC2130 Ver 3
-* TMC5160 any version
+* TMC5160 any version. Note: A few people have seen issues where these motors stop working when set to medium to high current levels. We are trying to get to the bottom of the issue. It does not appear to be a hardware or firmware issue. It is likely one of the dozens of settings. We are not experts on these motors and cannot guarantee full performance from them at this time. 
 
 ### Jumper Setup.
 

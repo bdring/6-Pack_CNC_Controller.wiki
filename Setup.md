@@ -12,3 +12,17 @@ The recommended voltage is 12VDC - 36VDC (40VDC Max) for version 1.5 and later a
 
 Always turn off power and disconnect the USB before installing or removing CNC I/O Modules and Stepper Driver Modules. Make sure the modules are aligned and oriented correctly. A module off by one pin or rotated and do a lot of permanent damage. Double check before applying power. 
 
+Power On Check List
+
+- Program the ESP32 for the first time when it is not installed
+- Verify the startup messages via a [USB serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) connection.  
+- Are all module in the correct sockets?
+- Are they oriented properly?
+- Is the there any offset on the pins?
+- Are they screwed down?
+- Are all the jumpers set properly?
+- Is the ESP32 installed and oriented properly?
+- Is the main power within the voltage spec?
+- Are the +/- wires in the right orientation?
+- Apply main power first.
+- Install USB second

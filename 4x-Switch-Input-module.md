@@ -90,6 +90,14 @@ In the open state, the signal is low. In the closed state the signal is high. Th
 
 If the signal are inverted from what you want adjust these settings.
 
+You can set the defaults in your machine definition with...
+
+```C++
+#define DEFAULT_INVERT_LIMIT_PINS       0
+#define DEFAULT_INVERT_PROBE_PIN        0
+```
+
+
 ### Source Files 
 [Github Repo](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/4x_Opto_Input).
 

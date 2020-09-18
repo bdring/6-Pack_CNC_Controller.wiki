@@ -42,7 +42,7 @@ Socket #2 should work...not tested yet. (waiting for V1p1 hardware)
 
 ```C++
 // RS485 Modbus In socket #3
-#define SPINDLE_TYPE            SPINDLE_TYPE_HUANYANG // sets default...double check $Spindle/Type setting
+#define SPINDLE_TYPE            SpindleType::HUANYANG // default, check actual $Spindle/Type Setting
 #define VFD_RS485_TXD_PIN        GPIO_NUM_26
 #define VFD_RS485_RTS_PIN        GPIO_NUM_4
 #define VFD_RS485_RXD_PIN        GPIO_NUM_16
@@ -50,7 +50,7 @@ Socket #2 should work...not tested yet. (waiting for V1p1 hardware)
 
 ```C++
 // RS485 Modbus In socket #4
-#define SPINDLE_TYPE            SPINDLE_TYPE_HUANYANG // sets default...double check $Spindle/Type setting
+#define SPINDLE_TYPE            SpindleType::HUANYANG // default, check actual $Spindle/Type Setting
 #define VFD_RS485_TXD_PIN        GPIO_NUM_14
 #define VFD_RS485_RTS_PIN        GPIO_NUM_13
 #define VFD_RS485_RXD_PIN        GPIO_NUM_15

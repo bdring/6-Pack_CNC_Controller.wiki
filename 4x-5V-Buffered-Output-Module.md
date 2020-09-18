@@ -9,6 +9,7 @@ It can be used on Module #2, #3, #4 and number #5.
 Here is an example using Module Socket #3.
 ```C++
 // Example 5V output CNC module in socket #3
+#define SPINDLE_TYPE            SpindleType::PWM
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
 #define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
 #define SPINDLE_DIR_PIN         GPIO_NUM_16  // 3rd channel
@@ -28,6 +29,7 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 
 ```C++
 // Example (4x) 5V Buffer Output on socket #5
+#define SPINDLE_TYPE            SpindleType::RELAY
 #define SPINDLE_OUTPUT_PIN      I2SO(24) // No PWM
 #define SPINDLE_DIR_PIN         I2SO(25)
 #define COOLANT_MIST_PIN        I2SO(26)

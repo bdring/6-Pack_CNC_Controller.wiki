@@ -9,13 +9,13 @@ This is a high current AC/DC relay. There is an LED to indicate its state. There
 
 ```C++
 // Relay module as spindle on CNC I/O Module socket #2
-#define SPINDLE_TYPE            SPINDLE_TYPE_RELAY // default, check actual $Spindle/Type Setting
+#define SPINDLE_TYPE            SpindleType::RELAY // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_2 // relay as spindle on module socket #2
 ```
 
 ```C++
 // Relay module as spindle on CNC I/O Module socket #3
-#define SPINDLE_TYPE            SPINDLE_TYPE_RELAY // default, check actual $Spindle/Type Setting
+#define SPINDLE_TYPE            SpindleType::RELAY // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26 // relay as spindle on module socket #3
 ```
 

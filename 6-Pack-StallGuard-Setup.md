@@ -58,9 +58,40 @@ Set the settings below. X is used, but this applies to any axis with
 - Check inversion
 
   
-### Tuning Tips
-  
+## Testing and Tuning
 
-  ...more to come.
+  Turn on the display of StallGuard data with **$Report/StallGuard=X**. This will cause StallGuard data to be output to the [USB/Serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port. It must use the serial port for best speed and timing of the data. The data will look like this. These are 4 readings directly before a stall was detected.
 
+  ```
+  [MSG:X Stallguard 0   SG_Val: 0168   Rate: 00352 mm/min SG_Setting:5]
+  [MSG:X Stallguard 0   SG_Val: 0087   Rate: 00400 mm/min SG_Setting:5]
+  [MSG:X Stallguard 0   SG_Val: 0072   Rate: 00400 mm/min SG_Setting:5]
+  [MSG:X Stallguard 1   SG_Val: 0000   Rate: 00400 mm/min SG_Setting:5]
+  ```
+
+  This is what the values mean...
+
+  - **X** This is the axis being displayed
+  - **Stallguard 0** This shows whether a stall has been detected. 1=stall detected.
+  - **SG_Val: 0168** This is the current value of the Stallguard sensor. You want to get this to 0000
+  - **Rate: 400** This is the current step rate Grbl_ESP32 is producing. This should be close to your **$HomingSeek** value, but will rise and lower due to acceleration and deceleration
+  - **SG_Setting:5** This is the current **$xStallGuard** setting.
+
+  Set the **$HomingSeek** to a mid range value like 400mm/min.
+
+  Set the **$StallGuardTuning** to a typical value of 10.
+
+  Home using **$HX**. Add a load to the motor close to stalling it. Watch the values.
+
+  You want the value to drop to 0 and the SG to change from 0 to 1.
+
+  Try different speeds and **$xStallGuard** values.
+
+  Lower values = **$xStallGuard** lower make it more sensitive.
+
+  Try adjusting **$xStallGuard** up and down until you get a the best sensitivity without false triggers. Record your result.
+
+  Try different **$HomingSeek** values with the same process.
+
+  Use the best combination of values you find.
   

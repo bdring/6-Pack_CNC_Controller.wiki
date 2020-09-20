@@ -53,10 +53,10 @@ Here is a module
 
 ```C++
 // Socket #1
-// #1 GPIO_NUM_33 
-// #2 GPIO_NUM_32
-// #3 GPIO_NUM_35 (input only)
-// #4 GPIO_NUM_34 (input only)
+// #1 GPIO_NUM_33 (Sg1)
+// #2 GPIO_NUM_32 (Sg2)
+// #3 GPIO_NUM_35 (Sg3) (input only)
+// #4 GPIO_NUM_34 (Sg4) (input only)
 // #5 GPIO_NUM_14
 // #6 GPIO_NUM_13
 // #7 GPIO_NUM_15
@@ -65,8 +65,8 @@ Here is a module
 // Socket #2
 // #1 GPIO_NUM_2
 // #2 GPIO_NUM_25
-// #3 GPIO_NUM_39 (input only)
-// #4 GPIO_NUM_36 (input only)
+// #3 GPIO_NUM_39 (Sg5) (input only)
+// #4 GPIO_NUM_36 (Sg6) (input only)
 // #5 GPIO_NUM_14
 // #6 GPIO_NUM_13
 // #7 GPIO_NUM_15

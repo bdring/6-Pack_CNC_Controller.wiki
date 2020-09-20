@@ -1,6 +1,6 @@
 ### Stepper Motor Pin mapping 1-6 Right to Left
 
-Note: On schematic 123456 is labeled XYZABC, but letter may be assigned to any socket .
+Note: On early versions 123456 is labeled XYZABC, but axis letters may be assigned to any socket .
 
 ```C++
 // Motor Socket #1 (Left End)

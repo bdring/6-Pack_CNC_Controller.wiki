@@ -9,6 +9,7 @@ It can be used on Module #2, #3, #4 and number #5.
 Here is an example using Module Socket #3.
 ```C++
 // Example 5V output CNC module in socket #3
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define SPINDLE_TYPE            SpindleType::PWM
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
 #define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
@@ -18,10 +19,20 @@ Here is an example using Module Socket #3.
 
 ```C++
 // 5V Output Module in Socket #4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define USER_DIGITAL_PIN_1      GPIO_NUM_14
 #define USER_DIGITAL_PIN_2      GPIO_NUM_13
 #define USER_DIGITAL_PIN_3      GPIO_NUM_15
 #define USER_DIGITAL_PIN_4      GPIO_NUM_12
+```
+
+```C++
+// 5V output CNC module in socket #4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+#define COOLANT_MIST_PIN        GPIO_NUM_14
+#define COOLANT_FLOOD_PIN       GPIO_NUM_13
+#define USER_DIGITAL_PIN_0_PIN  GPIO_NUM_15
+#define USER_ANALOG_PIN_0_FREQ  GPIO_NUM_12
 ```
 
 Here is an example using Module Socket #5. Note: Socket #5 uses shift register pins and currently PWM is not supported on those pins
@@ -29,6 +40,7 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 
 ```C++
 // Example (4x) 5V Buffer Output on socket #5
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define SPINDLE_TYPE            SpindleType::RELAY
 #define SPINDLE_OUTPUT_PIN      I2SO(24) // No PWM
 #define SPINDLE_DIR_PIN         I2SO(25)

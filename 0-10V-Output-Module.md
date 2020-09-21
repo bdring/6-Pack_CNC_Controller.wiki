@@ -34,6 +34,7 @@ Socket #2 can be used
 
 ```C++
 // when used in socket #3
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/0-10V-Output-Module
 #define SPINDLE_TYPE            SpindleType::_10V// default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_4
@@ -42,6 +43,7 @@ Socket #2 can be used
 
 ```C++
 // when used in socket #4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/0-10V-Output-Module
 #define SPINDLE_TYPE            SpindleType::_10V// default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_14
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_13

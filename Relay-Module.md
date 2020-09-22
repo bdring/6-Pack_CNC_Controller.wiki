@@ -1,4 +1,4 @@
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_132713.jpg" width="600">
+<img src="https://user-images.githubusercontent.com/189677/93836374-2d88b400-fc48-11ea-8ecd-c18c63e64a02.jpg" width="600">
 
 This is a high current AC/DC relay. There is an LED to indicate its state. There is a 3 position terminal block to access all pins of the relay.
 

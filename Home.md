@@ -1,6 +1,6 @@
 # Welcome to the 6-Pack_CNC_Controller wiki!
 
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_120633.jpg" width="600">
+<img src="https://user-images.githubusercontent.com/189677/93836185-74c27500-fc47-11ea-8bed-5d419974c196.jpg" width="600">
 
 ### Basic Setup
 

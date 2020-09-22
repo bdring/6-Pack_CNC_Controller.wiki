@@ -1,11 +1,11 @@
 This is a list of all existing CNC I/O modules. Click on on the links to go to a full page for specific module. Each module list which sockets can be used and the machine definitions required for those sockets.
 
 ### [4x Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module) (limit switches, probes, buttons, etc) [Buy on Tindie](https://www.tindie.com/products/33366583/4x-input-cnc-io-module/)
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_131716.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/189677/93836299-ee5a6300-fc47-11ea-8398-9aaca2ea094e.jpg" width="300">
 
 ### [Relay Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module) (AC and DC Spindles, Coolant, Vacuums, Valves, etc) [Buy on Tindie](https://www.tindie.com/products/21161/)
 
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/master/images/20200711_132713.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/189677/93836374-2d88b400-fc48-11ea-8ecd-c18c63e64a02.jpg" width="300">
 
 ### [5V Output Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module) (PWM Spindle Control, Lasers, External Relays) [Buy on Tindie](https://www.tindie.com/products/21163/)
 

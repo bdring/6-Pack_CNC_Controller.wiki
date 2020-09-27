@@ -20,10 +20,10 @@ Here is an example using Module Socket #3.
 ```C++
 // 5V Output Module in Socket #4
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
-#define USER_DIGITAL_PIN_1      GPIO_NUM_14
-#define USER_DIGITAL_PIN_2      GPIO_NUM_13
-#define USER_DIGITAL_PIN_3      GPIO_NUM_15
-#define USER_DIGITAL_PIN_4      GPIO_NUM_12
+#define USER_DIGITAL_PIN_0      GPIO_NUM_14
+#define USER_DIGITAL_PIN_1      GPIO_NUM_13
+#define USER_DIGITAL_PIN_2      GPIO_NUM_15
+#define USER_DIGITAL_PIN_3      GPIO_NUM_12
 ```
 
 ```C++

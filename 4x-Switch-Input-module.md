@@ -90,17 +90,29 @@ In the open state, the signal is low. In the closed state the signal is high. Th
 
 If the signal are inverted from what you want adjust these settings.
 
+For control pins, you need to set #define INVERT_CONTROL_PIN_MASK to match the switches you defined and the switch type (N.O. or N.C.) you are using. It is a 4 bit value with a default of B1111. The bit order is Cycle Start | Feed Hold | Reset | Safety Door.
+
+For N.O switches set the bits to 0 like B0000. 
+
+For N.C switches set the bits to 1 like B1111.
+
+The value of bits for switches you have not define does not matter.
+
+You can put it in your machine definition file like this.
+
+```C++
+#ifdef INVERT_CONTROL_PIN_MASK
+#    undef INVERT_CONTROL_PIN_MASK
+#endif
+#define INVERT_CONTROL_PIN_MASK B0001
+```
+
 You can set the defaults in your machine definition with...
 
 ```C++
 #define DEFAULT_INVERT_LIMIT_PINS       0
 #define DEFAULT_INVERT_PROBE_PIN        0
 
-#ifdef INVERT_CONTROL_PIN_MASK
-#    undef INVERT_CONTROL_PIN_MASK
-#endif
-// only set the bits you need to flip 
-#define INVERT_CONTROL_PIN_MASK (bit (CONTROL_SAFETY_DOOR_PIN) |bit(CONTROL_PIN_INDEX_FEED_HOLD) | bit(CONTROL_PIN_INDEX_CYCLE_START) | bit(CONTROL_PIN_INDEX_RESET))
 
 ```
 

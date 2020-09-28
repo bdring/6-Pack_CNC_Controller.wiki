@@ -99,6 +99,7 @@ You can set the defaults in your machine definition with...
 #ifdef INVERT_CONTROL_PIN_MASK
 #    undef INVERT_CONTROL_PIN_MASK
 #endif
+// only set the bits you need to flip 
 #define INVERT_CONTROL_PIN_MASK (bit (CONTROL_SAFETY_DOOR_PIN) |bit(CONTROL_PIN_INDEX_FEED_HOLD) | bit(CONTROL_PIN_INDEX_CYCLE_START) | bit(CONTROL_PIN_INDEX_RESET))
 
 ```

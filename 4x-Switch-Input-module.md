@@ -95,6 +95,12 @@ You can set the defaults in your machine definition with...
 ```C++
 #define DEFAULT_INVERT_LIMIT_PINS       0
 #define DEFAULT_INVERT_PROBE_PIN        0
+
+#ifdef INVERT_CONTROL_PIN_MASK
+#    undef INVERT_CONTROL_PIN_MASK
+#endif
+#define INVERT_CONTROL_PIN_MASK (bit (CONTROL_SAFETY_DOOR_PIN) |bit(CONTROL_PIN_INDEX_FEED_HOLD) | bit(CONTROL_PIN_INDEX_CYCLE_START) | bit(CONTROL_PIN_INDEX_RESET))
+
 ```
 
 

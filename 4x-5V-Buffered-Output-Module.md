@@ -31,8 +31,8 @@ Here is an example using Module Socket #3.
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define COOLANT_MIST_PIN        GPIO_NUM_14
 #define COOLANT_FLOOD_PIN       GPIO_NUM_13
-#define USER_DIGITAL_PIN_0_PIN  GPIO_NUM_15
-#define USER_ANALOG_PIN_0_FREQ  GPIO_NUM_12
+#define USER_DIGITAL_PIN_0      GPIO_NUM_15
+#define USER_ANALOG_PIN_0       GPIO_NUM_12
 ```
 
 Here is an example using Module Socket #5. Note: Socket #5 uses shift register pins and currently PWM is not supported on those pins

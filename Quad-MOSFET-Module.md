@@ -38,8 +38,8 @@ Here is an example using Module Socket #5.
 
 ```C++
 //Example Quad MOSFET module on socket #5
-#define USER_DIGITAL_PIN_1     I2SO(24)
-#define USER_DIGITAL_PIN_2     I2SO(25)
-#define USER_DIGITAL_PIN_3     I2SO(26)
-#define USER_DIGITAL_PIN_4     I2SO(27)
+#define USER_DIGITAL_PIN_0     I2SO(24)
+#define USER_DIGITAL_PIN_1     I2SO(25)
+#define USER_DIGITAL_PIN_2     I2SO(26)
+#define USER_DIGITAL_PIN_3     I2SO(27)
 ```

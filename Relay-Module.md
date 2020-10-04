@@ -9,20 +9,20 @@ This is a high current AC/DC relay. There is an LED to indicate its state. There
 
 ```C++
 // Relay module as spindle on CNC I/O Module socket #2
-https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
 #define SPINDLE_TYPE            SpindleType::RELAY // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_2 // relay as spindle on module socket #2
 ```
 
 ```C++
 // Relay module as spindle on CNC I/O Module socket #3
-https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
 #define SPINDLE_TYPE            SpindleType::RELAY // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26 // relay as spindle on module socket #3
 ```
 
 ```C++
-https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
 // Relay module as Mist on CNC I/O Module socket #4
 #define COOLANT_MIST_PIN  GPIO_NUM_14 // Relay for Mist on module socket #4
 ```

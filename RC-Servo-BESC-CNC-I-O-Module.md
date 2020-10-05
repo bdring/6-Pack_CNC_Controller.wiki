@@ -33,3 +33,16 @@ Example machine definition
 #define C_SERVO_RANGE_MIN       0.0
 #define C_SERVO_RANGE_MAX       15.0
 ```
+### Direct Analog Control
+
+You can also directly send PWM signals to servo with the [M67 and M68](https://github.com/bdring/Grbl_Esp32/wiki/M62,-M63,-M64,-M65-&-M67-User-I-O-Commands) commands.
+
+```C++
+// Example Servo module in socket #4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module
+// https://github.com/bdring/Grbl_Esp32/wiki/M62,-M63,-M64,-M65-&-M67-User-I-O-Commands
+#define USER_ANALOG_PIN_0       GPIO_NUM_14
+#define USER_ANALOG_PIN_1       GPIO_NUM_13 
+#define USER_ANALOG_PIN_2       GPIO_NUM_15
+#define USER_ANALOG_PIN_3       GPIO_NUM_12
+```

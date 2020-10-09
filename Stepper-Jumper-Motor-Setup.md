@@ -26,7 +26,7 @@ This jumper is located in the center of the controller. It sets the voltage of t
 This either routes SPI data or microstep level signals to the stepper driver sockets. Note: The MS pins hardwire the drivers to the highest microstep level.
 
 - **Trinamic SPI Drivers** Place all jumpers in the SPI position
-- **All Others** Place all jumpers in the MS position.
+- **All Others** Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
 
 ### TMC5160 Jumper
 

@@ -19,7 +19,7 @@ Power can come from either the controller or externally. The is a switch to sele
 #define DYNAMIXEL_RXD           GPIO_NUM_26
 #define DYNAMIXEL_RTS           GPIO_NUM_4
 #define DYNAMIXEL_TXD           GPIO_NUM_16
-#define A_SERVO_PIN             GPIO_PIN_27
+#define A_SERVO_PIN             GPIO_PIN_27 // RC Servo
 
 
 #define X_DYNAMIXEL_ID          1 // protocol ID

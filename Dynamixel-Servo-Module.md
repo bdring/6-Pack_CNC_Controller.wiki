@@ -20,7 +20,7 @@ https://github.com/bdring/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module
 #define DYNAMIXEL_RXD           GPIO_NUM_26
 #define DYNAMIXEL_RTS           GPIO_NUM_4
 #define DYNAMIXEL_TXD           GPIO_NUM_16
-#define A_SERVO_PIN             GPIO_PIN_27 // RC Servo
+#define A_SERVO_PIN             GPIO_NUM_27 // RC Servo
 
 #define X_DYNAMIXEL_ID          1 // Dynamixel protocol ID
 #define Y_DYNAMIXEL_ID          2 // Dynamixel protocol ID

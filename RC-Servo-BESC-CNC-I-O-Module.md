@@ -27,9 +27,6 @@ Example machine definition
 #define SPINDLE_TYPE            SpindleType::BESC // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 
-// Required
-#define SERVO_Z_PIN 		      GPIO_NUM_14
-
 #define A_SERVO_PIN                   GPIO_NUM_4
 #define DEFAULT_A_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_A_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing

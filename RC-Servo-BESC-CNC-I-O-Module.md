@@ -22,26 +22,19 @@ Example machine definition
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 
 // Required
-	#define SERVO_Z_PIN 		      GPIO_NUM_14
-        
+#define SERVO_Z_PIN 		      GPIO_NUM_14
 
 #define A_SERVO_PIN                   GPIO_NUM_4
 #define DEFAULT_A_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_A_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing
-#define A_SERVO_CAL_MIN               1.0   // calibration factor for the minimum PWM duty
-#define A_SERVO_CAL_MAX               1.0   // calibration factor for the maximum PWM duty
 
 #define B_SERVO_PIN                   GPIO_NUM_16
 #define DEFAULT_B_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_B_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing
-#define B_SERVO_CAL_MIN               1.0   // calibration factor for the minimum PWM duty
-#define B_SERVO_CAL_MAX               1.0   // calibration factor for the maximum PWM duty
 
 #define C_SERVO_PIN                   GPIO_NUM_27
 #define DEFAULT_C_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_C_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing
-#define C_SERVO_CAL_MIN               1.0   // calibration factor for the minimum PWM duty
-#define C_SERVO_CAL_MAX               1.0   // calibration factor for the maximum PWM duty
 ```
 ### Direct Analog Control
 

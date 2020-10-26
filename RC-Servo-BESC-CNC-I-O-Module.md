@@ -17,6 +17,12 @@ This module allows control of up to (4) RC Servos. You can also connect a BESC (
 Example machine definition 
 
 ```C++
+// RC Servo Module on Socket #4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module
+#define SERVO_Z_PIN 		      GPIO_NUM_14 // Required
+#define DEFAULT_A_MAX_TRAVEL          5.0         // Optional default
+#define DEFAULT_A_HOMING_MPOS         5.0         // Optional default
+
 // For Module Socket #3 BESC on #1 on A,B,& C axis RC Servos on pins 2,3,& 4.
 #define SPINDLE_TYPE            SpindleType::BESC // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26

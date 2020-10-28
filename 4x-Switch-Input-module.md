@@ -42,6 +42,21 @@ Examples
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
 #define X2_LIMIT_PIN            GPIO_NUM_34 // second x limit switch
+
+#define DEFAULT_INVERT_LIMIT_PINS       0  // Sets the default for N.O. switches
+
+```
+
+```C++
+// 4x Input Module in Socket #1
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
+#define X_LIMIT_PIN             GPIO_NUM_33
+#define Y_LIMIT_PIN             GPIO_NUM_32
+#define Z_LIMIT_PIN             GPIO_NUM_35
+#define PROBE_PIN               GPIO_NUM_34
+
+#define DEFAULT_INVERT_LIMIT_PINS       0
+#define DEFAULT_INVERT_PROBE_PIN        0
 ```
 
 ```C++

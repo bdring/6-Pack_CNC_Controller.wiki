@@ -7,7 +7,7 @@ Note: On early versions 123456 is labeled XYZABC, but axis letters may be assign
 Disable           I2SO(0)
 Direction         I2SO(1)
 Step              I2SO(2)
-MS3               I2SO(3)
+CS/MS3            I2SO(3)
 
 // Motor Socket #2 
 Disable           I2SO(7)

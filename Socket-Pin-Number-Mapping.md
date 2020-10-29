@@ -10,34 +10,34 @@ Step              I2SO(2)
 MS3               I2SO(3)
 
 // Motor Socket #2 
-Disable           I2SO(4)
-Direction         I2SO(5)
-Step              I2SO(7)
-MS3               I2SO(6)
+Disable           I2SO(7)
+Direction         I2SO(4)
+Step              I2SO(5)
+CS/MS3            I2SO(6)
 
 // Motor Socket #3
 Disable           I2SO(8)
 Direction         I2SO(9)
 Step              I2SO(11)
-MS3               I2SO(10)
+CS/MS3            I2SO(10)
 
 // Motor Socket #4
 Disable           I2SO(12)
 Direction         I2SO(13)
 Step              I2SO(15)
-MS3               I2SO(14)
+CS/MS3            I2SO(14)
 
 // Motor Socket #5
 Disable           I2SO(16)
 Direction         I2SO(17)
 Step              I2SO(18)
-MS3               I2SO(19)
+CS/MS3            I2SO(19)
 
 // Motor Socket #6
 Disable           I2SO(20)
 Direction         I2SO(21)
 Step              I2SO(23)
-MS3               I2SO(22)
+CS/MS3            I2SO(22)
 ```
 
 

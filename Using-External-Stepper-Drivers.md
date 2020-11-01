@@ -47,7 +47,7 @@ Wire to the external driver per below. You will have to daisy chain the common s
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/connections.png" width="400">
 
-
+Common ground wiring is shown in the image below. Notice the common wire (black) loops through all the (-) sides of the signals.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200712_090140-scaled.jpg" width="600">
 

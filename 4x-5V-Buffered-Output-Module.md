@@ -18,6 +18,16 @@ Here is an example using Module Socket #3.
 ```
 
 ```C++
+// 5V output CNC module in socket #4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+#define SPINDLE_TYPE                SpindleType::PWM
+#define SPINDLE_OUTPUT_PIN          GPIO_NUM_14
+#define SPINDLE_ENABLE_PIN          GPIO_NUM_13 // optional 
+#define SPINDLE_DIR_PIN             GPIO_NUM_15 // optional
+//                                  GPIO_NUM_12
+```
+
+```C++
 // 5V Output Module in Socket #4
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define USER_DIGITAL_PIN_0      GPIO_NUM_14

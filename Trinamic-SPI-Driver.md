@@ -77,3 +77,7 @@ Here is a typical setup for all sockets. You can re-assign any socket for ganged
 #define C_CS_PIN                I2SO(22)
 #define C_RSENSE                X_RSENSE
 ```
+
+### Other Issues
+
+Make sure you **do not install** any drivers in sockets that are not setup in your machine definition files. These will interfere with the SPI communication and no drivers will setup correctly.

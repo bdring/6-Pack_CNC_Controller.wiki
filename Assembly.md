@@ -2,16 +2,12 @@
 
 The Tindie Kit is nearly fully assembled. There are just a few things to solder and screw together. If you bought a pre-programmed module, much of this will already be done for you because extra testing is done.
 
-### Solder Terminal Blocks
-
-Place the 4 pin terminal block headers on the top side of the board, with the longer side pointing out of the board. Solder them in place. Press the terminal blocks. The terminal blocks can be placed in 2 orientations.
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200823_171259.jpg" width="500">
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200823_171119.jpg" width="500">
 
 ### Attach the mate to the power terminal block.
 
+They will come pre-installed but can be changed to a vertical orientation.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200823_171119.jpg" width="500">
 
 
 ### Install Jumpers

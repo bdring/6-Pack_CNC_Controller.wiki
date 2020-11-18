@@ -13,7 +13,7 @@ There are a few jumpers you need to set to deal with the different ways the vari
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
 
-This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. 
+This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. It also sets the voltage going to the I2SO(xx) pins of CNC I/O Module #5.
 
 - **Standard StepStick Drivers** These can generally use 3.3V or 5V.
 - **Trinamic SPI drivers** These must be set to 3.3V. The drivers send SPI data and optionally stallguard signals back to the ESP32, which requires 3.3V.

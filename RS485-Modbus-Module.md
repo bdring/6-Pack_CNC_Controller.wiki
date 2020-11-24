@@ -8,8 +8,8 @@ Ideally use 22-24awg twisted, shielded cable. If that is not available a twisted
 
 | RS485 Module | VFD  | Description    |
 | ------------ | ---- | -------------- |
-| A            | RS-  | Low (logic 1)  |
-| B            | RS+  | High (logic 1) |
+| A            | RS+  | Low (logic 1)  |
+| B            | RS-  | High (logic 1) |
 | Gnd          | N/C  | Terminate cable shield if you have one |
 
 
@@ -32,7 +32,7 @@ Before using the parameters must be setup per below.
 | PD143     | 2     | Motor Poles Typically 2. It is used for RPM Hz to RPM conversion |
 | PD163     | 1     | RS485 Address                                                |
 | PD164     | 1     | RS485 Baud rate: 9600                                        |
-| PD165     | 1     | RS485 Mode: RTU, 8N1                                         |
+| PD165     | 3     | RS485 Mode: RTU, 8N1                                         |
 
 ### Machine Definition Examples
 

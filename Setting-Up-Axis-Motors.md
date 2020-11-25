@@ -129,6 +129,8 @@ This is a feature where the 2 motors can self square using a homing switch on ea
 
 The CS/MS3 pin is used for StepStick and Trinamic drivers in deferent ways. Therefore you cannot mix those types. The external drivers to not use that pin, so you can mix external drivers and StepSticks or external drivers and Trinamic drivers.
 
+The Trinamic drivers use the same SPI signals as the SD card, so you must set the Vcc jumper to 3.3V if you use Trinamic drivers and an SD card. This may impact your ability to use external drivers.
+
 ### RC and Dynamixel Servos
 
 These are a special types of axis motors that do not use the motor sockets. They use CNC i/O module sockets. This could allow you to have more than 6 axis motors.

@@ -30,8 +30,8 @@ Here is an example using Module Socket #4.
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
 #define COOLANT_MIST_PIN       GPIO_NUM_14
 #define COOLANT_FLOOD_PIN      GPIO_NUM_13
-#define USER_DIGITAL_PIN_1     GPIO_NUM_15
-#define USER_DIGITAL_PIN_2     GPIO_NUM_12
+#define USER_DIGITAL_PIN_0     GPIO_NUM_15  // M62P0 M63P0
+#define USER_DIGITAL_PIN_1     GPIO_NUM_12  // M62P1 M63P1
 ```
 
 Here is an example using Module Socket #5.

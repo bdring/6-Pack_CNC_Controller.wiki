@@ -14,7 +14,7 @@ Here is an example using Module Socket #3.
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
 #define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
 #define SPINDLE_DIR_PIN         GPIO_NUM_16  // 3rd channel
-#define COOLANT_MIST_PIN        GPIO_NUM_27  // 4th channel
+#define COOLANT_MIST_PIN        GPIO_NUM_27  // M7 on M9 Off
 ```
 
 ```C++
@@ -30,19 +30,19 @@ Here is an example using Module Socket #3.
 ```C++
 // 5V Output Module in Socket #4
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
-#define USER_DIGITAL_PIN_0      GPIO_NUM_14
-#define USER_DIGITAL_PIN_1      GPIO_NUM_13
-#define USER_DIGITAL_PIN_2      GPIO_NUM_15
-#define USER_DIGITAL_PIN_3      GPIO_NUM_12
+#define USER_DIGITAL_PIN_0      GPIO_NUM_14 //  M62 M63
+#define USER_DIGITAL_PIN_1      GPIO_NUM_13 //  M62 M63
+#define USER_DIGITAL_PIN_2      GPIO_NUM_15 //  M62 M63
+#define USER_DIGITAL_PIN_3      GPIO_NUM_12 //  M62 M63
 ```
 
 ```C++
 // 5V output CNC module in socket #4
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
-#define COOLANT_MIST_PIN        GPIO_NUM_14
-#define COOLANT_FLOOD_PIN       GPIO_NUM_13
-#define USER_DIGITAL_PIN_0      GPIO_NUM_15
-#define USER_ANALOG_PIN_0       GPIO_NUM_12
+#define COOLANT_MIST_PIN        GPIO_NUM_14 //  M7 on M9 Off
+#define COOLANT_FLOOD_PIN       GPIO_NUM_13 //  M8 on M9 Off
+#define USER_DIGITAL_PIN_0      GPIO_NUM_15 //  M62 M63
+#define USER_ANALOG_PIN_0       GPIO_NUM_12 //  M67
 ```
 
 Here is an example using Module Socket #5. Note: Socket #5 uses shift register pins and currently PWM is not supported on those pins
@@ -54,8 +54,8 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 #define SPINDLE_TYPE            SpindleType::RELAY
 #define SPINDLE_OUTPUT_PIN      I2SO(24) // No PWM
 #define SPINDLE_DIR_PIN         I2SO(25)
-#define COOLANT_MIST_PIN        I2SO(26)
-#define COOLANT_FLOOD_PIN       I2SO(27)
+#define COOLANT_MIST_PIN        I2SO(26) //  M7 on M9 Off
+#define COOLANT_FLOOD_PIN       I2SO(27) //  M8 on M9 Off
 ```
 
 

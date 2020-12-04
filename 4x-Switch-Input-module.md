@@ -61,6 +61,7 @@ Examples
 
 ```C++
 // 4x Switch Input module  in socket #2
+// // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
 #define CONTROL_RESET_PIN           GPIO_NUM_2
 #define CONTROL_FEED_HOLD_PIN       GPIO_NUM_25
 #define CONTROL_CYCLE_START_PIN     GPIO_NUM_39
@@ -68,7 +69,7 @@ Examples
 ```
 It cannot be used on CNC I/O Module Socket #5, because those are output only pins.
 
-### Posible Inputs
+### Possible Inputs
 
 ```C++
 #define X_LIMIT_PIN   

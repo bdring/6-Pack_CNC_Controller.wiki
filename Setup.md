@@ -4,6 +4,11 @@
 
 The controller uses a plug in ESP32 Dev Kit Module. There is some great information about the module types used with Grbl_ESP32 [here](https://github.com/bdring/Grbl_Esp32/wiki/ESP32-DevKit-Versions#which-devkit). The bottom line is you need a 38 pin, 2 x 19 module with male pins on the bottom side. Row spacing can be 1.0" 1.1" or 1.2". The ESP32 CPU in the module should be the dual core ESP32-WROOM-32D. Espressif calls this Dev Kit module the ESP32-DevKitC-32D
 
+**Note:** If your enclosure can deal with an external antenna, get that one. The Wifi performance will be significantly better. Here they are at   [Mouser](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32U?qs=%252BEew9%252B0nqrCEVvpkdH%2FG5Q%3D%3D)
+
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/12/esp32_ant2.png" width="250">
+
 ### Power Supply
 
 The recommended voltage is 12VDC - 36VDC (40VDC Max) for version 1.5 and later and 12VDC - 24VDC (28VDC Max) for earlier versions. Current should be rated for whatever your stepper drivers will need plus about 1A extra for the rest of the electronics.

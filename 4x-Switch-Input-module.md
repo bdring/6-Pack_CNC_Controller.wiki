@@ -34,6 +34,8 @@ Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but 
 
 This module can be used on CNC I/O Module Sockets #1,#2,#3,& #4
 
+**Note:** Socket #2 uses GPIO_NUM_2 for the first channel. [GPIO_NUM_2 must be either left unconnected/floating, or driven Low, in order to enter the serial bootloader](https://github.com/espressif/esptool/wiki/ESP32-Boot-Mode-Selection). If you are having trouble loading a program and you have this module installed in module socket #2, you must either remove the module or change the state of the switch on the first channel. You can also upload firmware via WiFi or remove the ESP32 from the main board during programming
+
 Examples
 
 ```C++

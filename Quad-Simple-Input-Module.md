@@ -20,6 +20,7 @@ Examples
 
 ```C++
 // 4x Switch input module on CNC I/O module Socket #1
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
@@ -31,7 +32,7 @@ Examples
 
 ```C++
 // 4x Input Module in Socket #1
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
@@ -43,7 +44,7 @@ Examples
 
 ```C++
 // 4x Switch Input module  in socket #2
-// // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
 #define CONTROL_RESET_PIN           GPIO_NUM_2
 #define CONTROL_FEED_HOLD_PIN       GPIO_NUM_25
 #define CONTROL_CYCLE_START_PIN     GPIO_NUM_39
@@ -74,10 +75,6 @@ It cannot be used on CNC I/O Module Socket #5, because those are output only pin
 #define MACRO_BUTTON_3_PIN
 #define MACRO_BUTTON_4_PIN
 ```
-
-### Board Assembly
-
-The boards for sale on [Tindie](https://www.tindie.com/products/33366583/4x-input-cnc-io-module/) need to have the terminal blocks and header soldered. Start by joining the tall terminal blocks to the short terminal blocks. They have tabs and grooves that link them. See the pictures above.
 
 ### Settings
 

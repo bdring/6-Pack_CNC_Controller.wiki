@@ -24,18 +24,22 @@ Example machine definition
 #define DEFAULT_Z_HOMING_MPOS         5.0         // Optional default
 
 // For Module Socket #3 BESC on #1 on A,B,& C axis RC Servos on pins 2,3,& 4.
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module
 #define SPINDLE_TYPE            SpindleType::BESC // default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 
 #define A_SERVO_PIN                   GPIO_NUM_4
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module
 #define DEFAULT_A_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_A_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing
 
 #define B_SERVO_PIN                   GPIO_NUM_16
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module
 #define DEFAULT_B_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_B_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing
 
 #define C_SERVO_PIN                   GPIO_NUM_27
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RC-Servo-BESC-CNC-I-O-Module
 #define DEFAULT_C_MAX_TRAVEL          5.0   // Range of travel is 5mm
 #define DEFAULT_C_HOMING_MPOS         5.0   // MPos will be set to 5mm after homing
 ```

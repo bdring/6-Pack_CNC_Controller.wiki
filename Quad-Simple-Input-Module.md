@@ -111,5 +111,10 @@ You can set the defaults in your machine definition with...
 
 ```
 
+### Where to get one
+
+- [Build your own](https://github.com/bdring/6-Pack_CNC_Controller/tree/main/CNC_IO_Modules/Quad_Input/V1p1)
+- [Buy on Tindie](https://www.tindie.com/products/33366583/quad-input-cnc-io-module/)
+
 
    

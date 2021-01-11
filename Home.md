@@ -13,7 +13,7 @@
 * [Standard Stepper Motor Plugin Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 * [Trinamic SPI Stepper Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)
 * [External Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
-* UART type motors like TMC2209 are not supported yet.
+* UART type motors like TMC2209 are not supported yet. The TMC2209 can be used in StepStick mode, called SilentStepStick. The UART is not used, so you are forced into 16x microstepping and SpreadCycle (not silent) mode. Set jumper like StepStick drivers. 
 
 
 ### CNC I/O Modules

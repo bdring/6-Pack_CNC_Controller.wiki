@@ -16,6 +16,14 @@ Here is an example using Module Socket #3.
 #define SPINDLE_DIR_PIN         GPIO_NUM_16  // 3rd channel
 #define COOLANT_MIST_PIN        GPIO_NUM_27  // M7 on M9 Off
 ```
+// Example 5V output CNC module in socket #3
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+#define SPINDLE_TYPE            SpindleType::PWM
+#define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
+#define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
+#define LASER_OUTPUT_PIN        GPIO_NUM_16  // 3rd channel
+#define LASER_ENABLE_PIN        GPIO_NUM_27  // M7 on M9 Off
+
 
 ```C++
 // 5V output CNC module in socket #4

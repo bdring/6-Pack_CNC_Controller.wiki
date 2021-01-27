@@ -4,6 +4,8 @@ The 6 Pack is not designed for use with TMC2209 drivers. They can be used if you
 
 You should not mix these drivers with any other type.
 
+[Datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_SilentStepStick_datasheet_Rev1.20.pdf)
+
 ### Jumpers
 
 Put the (3) SPI/MS jumpers on the MS Side. That forces them to send Vcc signals to the drivers. This sets 16x microstepping mode. No other values can be used.

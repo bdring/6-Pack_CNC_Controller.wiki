@@ -28,5 +28,12 @@ Cooling with a fan and heatsinks on the modules is recommended for these drivers
 
 ### About Microstepping
 
-The microstepping will be set to the highest value via the jumpers. There is no other option. Grbl_ESP32 has a very high step rate, so it should not be an issue. The **$X/microsteps** type settings, are for SPI drivers only and do not affect these drivers.
+The **$X/microsteps** type settings, are for SPI drivers only and do not affect these drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or similar name).
+
+- **MS1** This is always high on the 6 Pack
+- **MS2** This is always high on the 6 Pack
+- **MS3**
+  - For High Add **#define USE_STEPSTICK** to your machine definition file
+  - For Low  Do **not** have #define USE_STEPSTICK in your machine definition file
+
 

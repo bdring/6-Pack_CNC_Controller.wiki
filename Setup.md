@@ -1,3 +1,15 @@
+### Be Careful and Check Your Work
+
+The 6 Pack is designed to be robust in operation, but you need to be careful when assembling it. A few thing can cause irreparable damage.
+
+-  **Stepper Modules in backwards or offset by one pin** This causes the high current and high voltage of the input power supply to be routed placed that cannot handle it. You will probably break just about everything if you do this.
+- **ESP32 in backwards or offset by one pin** This will likely break the ESP32 and possibly damage other items.
+- **Hooking up main power backwards** This will break just about everything.
+- **Installing CNC I/O Modules offset by one pin** This will likely break the module and could damage the ESP32.
+- **Installing parts while powered** Do not install a module while main power is on or the ESP32 via USB. 
+
+After assembling or changing modules, give one last check for orientation and alignment. Apply main power first and USB (if you are using it) second.
+
 ### ESP32 Dev Kit
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/04/esp32_1.png" width="250">

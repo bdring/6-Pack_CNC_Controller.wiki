@@ -1,6 +1,6 @@
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200720_090139.jpg" width="400">
 
-This can be used with spindle controllers that require a 0-10V analog voltage for speed control. It also has (2) opto isolated digital outputs that can be used for signals like direction. It has a potentiometer to adjust the output voltage, so it can be used with 3.3V and 5V signals. It has (3) LEDs to indicate the status of the outputs. The brightness of the LED on the spindle output pin will be proportional to the 0-10V output. It has a pluggable terminal block that can be installed horizontally or vertically.
+This can be used with spindle controllers that require a 0-10V analog voltage for speed control. It also has (2) opto isolated digital outputs that can be used for signals like direction. It has a potentiometer to adjust the output voltage, so it can be used with 3.3V and 5V signals. With a 3.3V signal the full speed output can be adjusted with the potentiometer from 4.75V to 11V. It has (3) LEDs to indicate the status of the outputs. The brightness of the LED on the spindle output pin will be proportional to the 0-10V output. It has a pluggable terminal block that can be installed horizontally or vertically.
 
 Current only the Huanyang VFD type spindles have been tested. Below are instructions for that.
 

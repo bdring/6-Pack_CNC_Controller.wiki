@@ -22,7 +22,9 @@ Connect one wire to ground and one to signal.
   
 ### Proximity Switches
 
-Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but most are higher voltage with a range of 6V-30V. This module can only provide 5V. If you need to support higher voltage switches, please contact us. Most use the standard Blue (0V), Brown (+) and Black (Signal) wire colors. See the image for the wiring. (Twidec p/n LJ8A3-2-Z/BX-5V)
+Proximity switches must be 3 wire 5V NPN type switches. Most are NPN types, but most are higher voltage with a range of 6V-30V. This module can only provide 5V. Most use the standard Blue (0V), Brown (+) and Black (Signal) wire colors. See the image for the wiring. (Twidec p/n LJ8A3-2-Z/BX-5V)
+
+If you need a higher voltage, you need to supply that yourself. Just wire the positive side of that power to the sensor and connect the negative side to the input module ground terminal (center pin) along with the sensor's ground pin.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/20200714_091327-scaled.jpg" width="400">
 

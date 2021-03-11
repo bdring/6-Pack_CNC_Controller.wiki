@@ -1,8 +1,8 @@
 ## Using TMC2209 Stepsticks
 
-The 6 Pack is not designed for use with TMC2209 drivers. They can be used if you buy the SilentStepStick modules. You must use them in specific modes and the UART will not be used. It is unlikely the UART will ever be supported, but some more adjustability might come in future versions of the firmware. 
+The 6 Pack is not designed for use with TMC2209 drivers. They can be used if you buy the SilentStepStick modules. You must use them in specific modes and the UART will not be used. 
 
-You should not mix these drivers with any other type.
+You should not mix these drivers with any other types.
 
 [Datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_SilentStepStick_datasheet_Rev1.20.pdf)
 

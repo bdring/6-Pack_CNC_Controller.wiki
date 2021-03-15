@@ -3,8 +3,6 @@ This is a list of all existing CNC I/O modules. Click on on the links to go to a
 ### [4x Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module) (limit switches, probes, buttons, etc) [Buy on Tindie](https://www.tindie.com/products/33366583/4x-input-cnc-io-module/)
 <img src="https://user-images.githubusercontent.com/189677/93836299-ee5a6300-fc47-11ea-8398-9aaca2ea094e.jpg" width="300">
 
-### [Quad Simple Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module) (limit switches, probes, buttons, etc)
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/12/20201129_133243.jpg" width="440">
 
 ### [Relay Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module) (AC and DC Spindles, Coolant, Vacuums, Valves, etc) [Buy on Tindie](https://www.tindie.com/products/21161/)
 

@@ -34,6 +34,6 @@ The **$X/microsteps** type settings, are for SPI drivers only and do not affect 
 - **MS2** This is always high on the 6 Pack
 - **MS3**
   - For High Add **#define USE_STEPSTICK** to your machine definition file
-  - For Low  Do **not** have #define USE_STEPSTICK in your machine definition file
+  - For Low  Do **not** have #define USE_STEPSTICK in your machine definition file. The driver's internal pull down resistors will be used.
 
 

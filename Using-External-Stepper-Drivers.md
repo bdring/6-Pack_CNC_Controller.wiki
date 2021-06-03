@@ -67,3 +67,5 @@ A second, and possibly better, way it to change the wiring from common cathode (
 
 You can mix external drivers and standard StepStick style drivers, but you should not use Trinamic SPI type drivers. They send signals back to the ESP32 and the ESP32 is not compatible with the 5V Vcc setting.
 
+If you must use Trinamic and external drivers you can use [these drivers with a level shifter](https://www.tindie.com/products/33366583/external-stepper-motor-driver-ver-11/). Set the logic voltage at 3.3V.
+

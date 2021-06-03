@@ -70,3 +70,5 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 
 An easy way to safely and easily wire AC voltages is to use an [IOT relay](https://www.adafruit.com/product/2935).
 
+<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/main/images/iot_relay.png" width="400">
+

@@ -23,6 +23,12 @@ This is a high current AC/DC relay. There is an LED to indicate its state. There
 
 ```C++
 // https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
+// Relay module as Mist on CNC I/O Module socket #3
+#define COOLANT_MIST_PIN  GPIO_NUM_26 // Relay for Mist on module socket #3
+```
+
+```C++
+// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module
 // Relay module as Mist on CNC I/O Module socket #4
 #define COOLANT_MIST_PIN  GPIO_NUM_14 // Relay for Mist on module socket #4
 ```

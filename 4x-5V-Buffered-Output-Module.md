@@ -66,5 +66,7 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 #define COOLANT_FLOOD_PIN       I2SO(27) //  M8 on M9 Off
 ```
 
+### Tips
 
+An easy way to safely and easily wire AC voltages is to use an [IOT relay](https://www.adafruit.com/product/2935).
 

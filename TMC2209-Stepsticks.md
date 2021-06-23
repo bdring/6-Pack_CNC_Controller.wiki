@@ -1,6 +1,6 @@
 ## Using TMC2209 Stepsticks
 
-The 6 Pack is not designed for use with TMC2209 drivers. They can be used if you buy the SilentStepStick modules. You must use them in specific modes and the UART will not be used. 
+The 6 Pack is not designed for use with TMC2209 drivers. They can be used if you buy the SilentStepStick or Stand Alone versions of the module modules. This treats them like traditional stepstick drivers. The UART will not be used. The 6 Pack tries to support as many types of drivers as possible, but the UART and SPI types could not both be accommodated. The 6 Pack supports Trinamic SPI types like the TMC2130.
 
 You should not mix these drivers with any other types.
 

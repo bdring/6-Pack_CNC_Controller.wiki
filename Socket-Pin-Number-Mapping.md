@@ -1,43 +1,43 @@
 ### Stepper Motor Pin mapping 1-6 Right to Left
 
-Note: On early versions 123456 is labeled XYZABC, but axis letters may be assigned to any socket .
+Note: On early versions 123456 is labeled XYZABC, but axis letters may be assigned to any socket. Change the numbers in the definitions to the axis letter you want to use. Valid axis letters are X, Y, Z, A, B, and C. You can also have a second motor for each axis like X2, Y2, etc. You do not need to specify them in any special order. Any motor number can be used for any axis letter. 
 
 ```C++
-// Motor Socket #1 (Left End)
-Disable           I2SO(0)
-Direction         I2SO(1)
-Step              I2SO(2)
-CS/MS3            I2SO(3)
+// Motor Socket #1 (Change motor number to letter to use motor)
+#define 1_DISABLE_PIN           I2SO(0)
+#define 1_DIRECTION_PIN         I2SO(1)
+#define 1_STEP_PIN              I2SO(2)
+#define 1_CS_PIN                I2SO(3)
 
-// Motor Socket #2 
-Disable           I2SO(7)
-Direction         I2SO(4)
-Step              I2SO(5)
-CS/MS3            I2SO(6)
+// Motor Socket #2 (Change motor number to letter to use motor)
+#define 2_DIRECTION_PIN         I2SO(4)
+#define 2_STEP_PIN              I2SO(5)
+#define 2_CS_PIN                I2SO(6)
+#define 2_DISABLE_PIN           I2SO(7)
 
-// Motor Socket #3
-Disable           I2SO(8)
-Direction         I2SO(9)
-Step              I2SO(10)
-CS/MS3            I2SO(11)
+// Motor Socket #3 (Change motor number to letter to use motor)
+#define 3_DISABLE_PIN           I2SO(8)
+#define 3_DIRECTION_PIN         I2SO(9)
+#define 3_STEP_PIN              I2SO(10)
+#define 3_CS_PIN                I2SO(11)
 
-// Motor Socket #4
-Direction         I2SO(12)
-Step              I2SO(13)
-Disable           I2SO(15)
-CS/MS3            I2SO(14)
+// Motor Socket #4 (Change motor number to letter to use motor)
+#define 4_DIRECTION_PIN         I2SO(12)
+#define 4_STEP_PIN              I2SO(13)
+#define 4_CS_PIN                I2SO(14)
+#define 4_DISABLE_PIN           I2SO(15)
 
-// Motor Socket #5
-Disable           I2SO(16)
-Direction         I2SO(17)
-Step              I2SO(18)
-CS/MS3            I2SO(19)
+// Motor Socket #5 (Change motor number to letter to use motor)
+#define 5_DISABLE_PIN           I2SO(16)
+#define 5_DIRECTION_PIN         I2SO(17)
+#define 5_STEP_PIN              I2SO(18)
+#define 5_CS_PIN                I2SO(19)
 
-// Motor Socket #6
-Direction         I2SO(20)
-Step              I2SO(21)
-Disable           I2SO(23)
-CS/MS3            I2SO(22)
+// Motor Socket #6 (Change motor number to letter to use motor)
+#define 6_DIRECTION_PIN         I2SO(20)
+#define 6_STEP_PIN              I2SO(21)
+#define 6_CS_PIN                I2SO(22)
+#define 6_DISABLE_PIN           I2SO(23)
 ```
 
 

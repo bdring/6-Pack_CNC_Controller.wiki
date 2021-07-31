@@ -4,6 +4,7 @@
 - [Jumper Setup](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
 - [Setting Up Motors](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Setting-Up-Axis-Motors)
 - [Socket Pin Numbering](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping)
+- [StallGuard setup](https://github.com/bdring/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)
 - [Expansion connector](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Expansion-Connector)
 
 ### CNC I/O Modules
@@ -23,3 +24,6 @@
 
 ### Other
 - [External Stepper Driver Adapters](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
+- [Support Stepper Drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Supported-Stepper-Drivers)
+- [TMC2209 Stepsticks](https://github.com/bdring/6-Pack_CNC_Controller/wiki/TMC2209-Stepsticks)
+- [Using Pololu TB67S249FTG](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-Pololu-TB67S249FTG)

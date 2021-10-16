@@ -20,7 +20,7 @@
 - [Relay module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Relay-Module)
 - [Dynamixel Servo Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module)
 - [Prototyping Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Prototype-CNC-IO-Module)
-- 
+- [OLED](https://github.com/bdring/Basic_OLED_CNC_IO_MODULE)
 
 ### Other
 - [External Stepper Driver Adapters](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)

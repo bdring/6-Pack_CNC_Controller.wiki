@@ -1,3 +1,5 @@
+We tried to support as many stepper drivers as possible, but certain driver sockets are not compatible other types. We think the types we do support should cover all application needs.
+
 The 6 Pack Supports (3) basic types of stepper drivers
 
 ## Standard StepStick Modules

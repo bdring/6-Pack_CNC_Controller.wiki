@@ -22,4 +22,4 @@ These are the large, enclosed drivers with big heatsinks. Please avoid the reall
 
 ## Not supported
 
-- Trinamic UART Drivers (TMC2208, TMC2209, etc).
+- Trinamic UART Drivers (TMC2208, TMC2209, etc). These drivers can typically only be used 4 per per board without complex hacks anyway.

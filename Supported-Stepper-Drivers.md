@@ -19,3 +19,7 @@ These are advanced drivers that use SPI communication to setup features. We curr
 These are the large, enclosed drivers with big heatsinks. Please avoid the really cheap TB6600 based drivers.
 
 [See this page](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
+
+## Not supported
+
+- Trinamic UART Drivers (TMC2208, TMC2209, etc).

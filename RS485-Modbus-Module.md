@@ -63,6 +63,8 @@ Socket # 5 cannot be used because all pins are output only.
 
 ## FluidNC Examples
 
+Module Socket #3 
+
 ```yaml
 Huanyang:
   uart:
@@ -73,5 +75,5 @@ Huanyang:
     mode: 8N1
   modbus_id: 1
   tool_num: 0
-  0=0% 0=25% 6000=25% 24000=100%
+  speed_map: 0=0% 0=25% 6000=25% 24000=100%
 ```

@@ -1,4 +1,4 @@
-
+New style parts. Check images at links.
 
 ### Stepper Motor Terminal Blocks
 

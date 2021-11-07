@@ -10,6 +10,8 @@
 
 ### Power Terminal block
 
+**Manufacturer:** Cixi Kefa Elec
+
 **Board side socket** p/n: XY2500R-B-5.00-2P [source](https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Ningbo-Xinlaiya-Elec-XY2500R-B-5-00-2P_C505815.html)
 
 **Mating plug** p/n: XY2500F-A-5.0-2P [source](https://lcsc.com/product-detail/Pluggable-System-Terminal-Block_Ningbo-Xinlaiya-Elec-XY2500F-A-5-0-2P_C504904.html)

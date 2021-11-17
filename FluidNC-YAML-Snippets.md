@@ -96,4 +96,5 @@ axes:
         step_pin: I2SO.13
         direction_pin: I2SO.12
         disable_pin: I2SO.15
-    ```
+  
+```

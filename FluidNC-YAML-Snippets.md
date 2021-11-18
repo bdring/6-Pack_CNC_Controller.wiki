@@ -59,7 +59,7 @@ axes:
         direction_pin: I2SO.4
         disable_pin: I2SO.7
         
-    motor0:
+    motor1:
       limit_neg_pin: gpio.35
       limit_pos_pin: NO_PIN
       limit_all_pin: NO_PIN

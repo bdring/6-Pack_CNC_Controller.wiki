@@ -22,9 +22,23 @@ This can be used with spindle controllers that require a 0-10V analog voltage fo
 | PD070     | 0     | External speed control is 0-10V                     |
 
 
+### FlidNC Config Examples
+
+In socket #3. Set Min RPM to 100Hz (6000 RPM)
+
+```yaml
+10V:
+  output_pin: gpio.26
+  forward_pin: gpio.4
+  reverse_pin: gpio.16
+  spinup_ms: 0
+  spindown_ms: 0
+  tool_num: 0
+  speed_map: 0=0% 6000=0% 24000=100%
+```
 
 
-### Machine definition
+### Grbl_ESP32 Machine definitions
 
 ***Note:** This module uses the VMot voltage. VMot should not exceed 32V is you install this module.
 

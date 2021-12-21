@@ -14,6 +14,28 @@ This module has (4) [On Semi NCV8403A](https://www.onsemi.com/pub/Collateral/NCV
 
 The central (2) terminal block is used for the power. The plug in mate can be oriented so the wires come in the top or either side. There are + and - terminals for each load.
 
+### FluidNC Examples
+
+Digital outputs on socket #4
+
+```yaml
+user_outputs:
+  analog0_pin: NO_PIN
+  analog1_pin: NO_PIN
+  analog2_pin: NO_PIN
+  analog3_pin: NO_PIN
+  analog0_hz: 5000
+  analog1_hz: 5000
+  analog2_hz: 5000
+  analog3_hz: 5000
+  digital0_pin: gpio.14
+  digital1_pin: gpio.13
+  digital2_pin: gpio.15
+  digital3_pin: gpio.12
+```
+
+### Grbl_ESP32 Examples
+
 Here is an example using Module Socket #3.
 ```C++
 // Example Quad MOSFET module in socket #3

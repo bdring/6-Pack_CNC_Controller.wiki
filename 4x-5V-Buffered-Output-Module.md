@@ -68,7 +68,14 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 
 ### Tips
 
-An easy way to safely and easily wire AC voltages is to use an [IOT relay](https://www.adafruit.com/product/2935).
+#### IOT Relay
+
+An easy way to safely and easily wire AC voltages is to use an [IOT relay](https://www.adafruit.com/product/2935). They are often out of stock, but can be found from other sources. Only one circuit is digitally controlled, but it is usually handy to have an outlet strip near your machine anyway. 
 
 <img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/main/images/iot_relay.png" width="400">
 
+#### Relay Circuits
+
+You cannot directly drive a stand alone relay, but relay circuits such as this one can be used. You want one that is controlled be a 5V signal and draws less than 20mA per channel on the control signal. Get one with a main power of 5V or the motor voltage you are using. Then you can use voltage from on of the fan connectors on the 6 Pack.
+
+<img src="https://github.com/bdring/FluidNC/wiki/images/external relays.png" width="400">

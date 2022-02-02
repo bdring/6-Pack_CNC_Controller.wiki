@@ -34,7 +34,24 @@ Before using the parameters must be setup per below.
 | PD164     | 1     | RS485 Baud rate: 9600                                        |
 | PD165     | 3     | RS485 Mode: RTU, 8N1                                         |
 
-### Machine Definition Examples
+### FluidNC config File Examples
+
+Module Socket #3 
+
+```yaml
+Huanyang:
+  uart:
+    txd_pin: gpio.26
+    rxd_pin: gpio.16
+    rts_pin: gpio.4
+    baud: 9600
+    mode: 8N1
+  modbus_id: 1
+  tool_num: 0
+  speed_map: 0=0% 0=25% 6000=25% 24000=100%
+```
+
+### Grbl_ESP32 Machine Definition Examples
 
 Socket #1 cannot be used because all pins are input only
 
@@ -61,19 +78,4 @@ Socket #2 should work...not tested yet. (waiting for V1p1 hardware)
 
 Socket # 5 cannot be used because all pins are output only.
 
-## FluidNC Examples
 
-Module Socket #3 
-
-```yaml
-Huanyang:
-  uart:
-    txd_pin: gpio.26
-    rxd_pin: gpio.16
-    rts_pin: gpio.4
-    baud: 9600
-    mode: 8N1
-  modbus_id: 1
-  tool_num: 0
-  speed_map: 0=0% 0=25% 6000=25% 24000=100%
-```

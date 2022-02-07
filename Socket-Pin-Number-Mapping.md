@@ -2,6 +2,51 @@
 
 Note: On early versions 123456 is labeled XYZABC, but axis letters may be assigned to any socket. Change the numbers in the definitions to the axis letter you want to use. Valid axis letters are X, Y, Z, A, B, and C. You can also have a second motor for each axis like X2, Y2, etc. You do not need to specify them in any special order. Any motor number can be used for any axis letter. 
 
+FluidNC
+
+```yaml
+
+
+      # motor 1
+        ms3_pin: i2so.3
+        step_pin: I2SO.2
+        direction_pin: I2SO.1
+        disable_pin: I2SO.0
+
+      # motor 2
+        ms3_pin: i2so.6
+        step_pin: I2SO.5
+        direction_pin: I2SO.4
+        disable_pin: I2SO.7
+
+      # motor 3
+        ms3_pin: i2so.11
+        step_pin: I2SO.10
+        direction_pin: I2SO.9
+        disable_pin: I2SO.8
+      
+      # motor 4
+        cs_pin: i2so.14
+        step_pin: I2SO.13
+        direction_pin: I2SO.12
+        disable_pin: I2SO.15
+
+      # motor 5
+        cs_pin: i2so.19
+        step_pin: I2SO.18
+        direction_pin: I2SO.17
+        disable_pin: I2SO.16
+
+      # motor 6
+        cs_pin: i2so.22
+        step_pin: I2SO.21
+        direction_pin: I2SO.20
+        disable_pin: I2SO.23
+
+```
+
+Grbl_ESP32
+
 ```C++
 // Motor Socket #1 (Change motor number to letter to use motor)
 #define 1_DISABLE_PIN           I2SO(0)

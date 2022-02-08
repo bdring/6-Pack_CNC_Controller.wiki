@@ -2,4 +2,6 @@ Most of the 6 Pack does not need a cooling fan. If you use plug in stepper modul
 
 The standard case has (2) mounts for fans. They are designed for standard 40mm square fans to be mounted on the outside. It probably works best if they blow at into the case. The air is vented over the modules.
 
+You don't need a very powerful fan. It will be overkill and annoyingly loud.
+
 <img src="https://github.com/bdring/FluidNC/wiki/images/hardware/20201102_124158.jpg" width="500">

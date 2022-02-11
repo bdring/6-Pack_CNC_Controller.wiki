@@ -37,6 +37,17 @@ In socket #3. Set Min RPM to 100Hz (6000 RPM)
   speed_map: 0=0% 6000=0% 24000=100%
 ```
 
+```yaml
+10V:
+  output_pin: gpio.14
+  forward_pin: gpio.13
+  reverse_pin: gpio.15
+  spinup_ms: 0
+  spindown_ms: 0
+  tool_num: 0
+  speed_map: 0=0% 6000=0% 24000=100%
+```
+
 
 ### Grbl_ESP32 Machine definitions
 

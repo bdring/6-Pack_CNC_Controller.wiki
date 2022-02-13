@@ -32,7 +32,7 @@ This either routes SPI data or microstep level signals to the stepper driver soc
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
-The Trinamic TMC5160 driver requires a special voltage on a pins.
+There is a TMC5160 jumper in the lower left corner of the controller. 
 
-- **Trinamic TMC5160 Drivers** Place jumper in the TMC5160 position (lower)
-- **All Others** Place the jumper in the default position (upper)
+- **Trinamic TMC5160 Drivers** Place jumper in the **TMC5160** position (lower)
+- **All Others** Place the jumper in the **Default** position (upper)

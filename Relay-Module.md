@@ -5,7 +5,22 @@ This is a high current AC/DC relay. There is an LED to indicate its state. There
 - [The source files are here.](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/Relay) 
 - [Schematic](https://github.com/bdring/6-Pack_CNC_Controller/blob/master/CNC_IO_Modules/Relay/V1p0/CNC_Module_Relay_V1p0.pdf)
 
-### Machine Definition Examples
+### FluidNC config Example
+
+```yaml
+relay:
+  output_pin: gpio.4
+  enable_pin: NO_PIN
+  direction_pin: NO_PIN
+  disable_with_s0: false
+  s0_with_disable: true
+  spinup_ms: 0
+  spindown_ms: 0
+  tool_num: 100
+  speed_map: 0=0.000% 0=100.000% 1=100%
+```
+
+### Grbl_ESP32 Machine Definition Examples
 
 ```C++
 // Relay module as spindle on CNC I/O Module socket #2

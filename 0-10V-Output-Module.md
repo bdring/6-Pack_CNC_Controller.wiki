@@ -53,9 +53,7 @@ In socket #3. Set Min RPM to 100Hz (6000 RPM)
 
 ***Note:** This module uses the VMot voltage. VMot should not exceed 32V is you install this module.
 
-Socket #1 cannot be used (inputs only)
-
-Socket #2 can be used
+This module should be used in sockets $3 and #4 only, do to the pin properties of the other sockets.
 
 ```C++
 // when used in socket #3
@@ -74,8 +72,6 @@ Socket #2 can be used
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_13
 #define SPINDLE_REVERSE_PIN     GPIO_NUM_15
 ```
-
-Socket $5 cannot be used (no PWM)
 
 ### Setup
 

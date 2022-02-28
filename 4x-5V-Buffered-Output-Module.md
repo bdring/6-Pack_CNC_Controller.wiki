@@ -6,6 +6,23 @@ This can be used for spindle and laser circuits, laser PWM signals and other fun
 
 It can be used on Module #2, #3, #4 and number #5.
 
+### FluidNC Examples
+
+```yaml
+relay:
+  output_pin: gpio.14
+  enable_pin: gpio.13
+  direction_pin: NO_PIN
+  disable_with_s0: false
+  s0_with_disable: true
+  spinup_ms: 0
+  spindown_ms: 0
+  tool_num: 100
+  speed_map: 0=0.000% 0=100.000% 1=100%
+```
+
+### Grbl_ESP32 Examples
+
 Here is an example using Module Socket #3.
 ```C++
 // Example 5V output CNC module in socket #3

@@ -34,6 +34,13 @@ relay:
   speed_map: 0=0.000% 0=100.000% 1=100%
 ```
 
+```yaml
+coolant:
+  flood_pin: gpio.14
+  mist_pin: gpio.13
+  delay_ms: 0
+```
+
 ### Grbl_ESP32 Examples
 
 Here is an example using Module Socket #3.

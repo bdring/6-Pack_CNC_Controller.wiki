@@ -1,0 +1,1 @@
+The files are located in [this folder](https://github.com/bdring/6-Pack_CNC_Controller/tree/main/3D_Files) of the wiki.

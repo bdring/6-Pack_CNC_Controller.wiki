@@ -28,3 +28,4 @@
 - [TMC2209 Stepsticks](https://github.com/bdring/6-Pack_CNC_Controller/wiki/TMC2209-Stepsticks)
 - [Using Pololu TB67S249FTG](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-Pololu-TB67S249FTG)
 - [Cooling Fans](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Cooling-Fans)
+- [3D files](https://github.com/bdring/6-Pack_CNC_Controller/wiki/3D-Files)

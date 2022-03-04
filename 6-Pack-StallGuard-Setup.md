@@ -16,6 +16,8 @@ I have not tested it with auto squaring. That will make things even more complex
 
 ### Setting up the hardware
 
+<img src="https://github.com/bdring/6-Pack_CNC_Controller/wiki/images/6Pack_Stallguard_setup.png" width="400">
+
 Drivers with StallGuard have a few extra pins than normal StepStick type drivers. They are located on the top edge of the module. The pin closer to the middle is the Diag1 pin. Grbl_ESP32 configures the driver to output a signal on this pin when a stall is detected.
 
 This signal needs to get to the ESP32. All available pins on the ESP32 are broken out to the modules, so a set of jumpers allows you to use some of those pins. Place a jumper shunt on the signal you want to use.

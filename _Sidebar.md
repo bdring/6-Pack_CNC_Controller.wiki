@@ -4,6 +4,7 @@
 - [Jumper Setup](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
 - [Setting Up Motors](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Setting-Up-Axis-Motors)
 - [Socket Pin Numbering](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping)
+  - [I/O Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping#cnc-io-module-pin-mapping)
 - [StallGuard setup](https://github.com/bdring/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)
 - [Expansion connector](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Expansion-Connector)
 

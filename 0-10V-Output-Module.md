@@ -24,7 +24,7 @@ This can be used with spindle controllers that require a 0-10V analog voltage fo
 
 ### FlidNC Config Examples
 
-In socket #3. Set Min RPM to 100Hz (6000 RPM)
+In socket #3
 
 ```yaml
 10V:
@@ -36,6 +36,9 @@ In socket #3. Set Min RPM to 100Hz (6000 RPM)
   tool_num: 0
   speed_map: 0=0% 6000=0% 24000=100%
 ```
+
+In socket #4
+
 
 ```yaml
 10V:

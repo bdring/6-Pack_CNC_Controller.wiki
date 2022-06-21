@@ -56,6 +56,24 @@ You would assign these pins as follows.
 
 These are the basic step and direction drivers. They are also known as Pololu drivers. You need to assign all pins. Below is an example showing X in socket 1 and X2 in socket 2.
 
+**FluidNC Firmware Config Example**
+
+```yaml
+   motor0:
+      limit_neg_pin: gpio.33
+      limit_pos_pin: gpio.32
+      limit_all_pin: NO_PIN
+      hard_limits: false
+      pulloff_mm:1.000
+      stepstick:
+        ms3_pin: i2so.3
+        step_pin: I2SO.2
+        direction_pin: I2SO.1
+        disable_pin: I2SO.0
+```
+
+**Grbl_ESP32 Firmware Example**
+
 ```C++
 #define USE_STEPSTICK   // Required to Use the MS3 pins
 
@@ -74,7 +92,36 @@ These are the basic step and direction drivers. They are also known as Pololu dr
 
 ### Trinamic Drivers
 
-Trinamic drivers run in SPI mode. They require the CS (Chip Select) pin and a few other values. The RSENSE is the sense resistor value on the module. Typically it will be the default.
+Trinamic drivers run in SPI mode. They require the CS (Chip Select) pin and a few other values. The RSENSE is the sense resistor value on the module. Typically it will be the default. You must define all the drivers that you have installed. An undefined driver will not have a controlled CS and interfere with other drivers.
+
+**FluidNC Firmware Config Example**
+
+```yaml
+    motor0:
+      limit_neg_pin: gpio.33
+      limit_pos_pin: NO_PIN
+      limit_all_pin: NO_PIN
+      hard_limits: false
+      pulloff_mm:1.000
+      tmc_2130:
+        cs_pin: i2so.3
+        run_amps: 0.50
+        hold_amps: 0.20
+        microsteps: 16
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+        step_pin: I2SO.2
+        direction_pin: I2SO.1
+        disable_pin: I2SO.0
+```
+
+**Grbl_ESP32 Firmware Example**
 
 ```C++
 #define TRINAMIC_RUN_MODE           Motors::TrinamicMode::StealthChop // can be StealthChop (default) or CoolStep
@@ -100,6 +147,23 @@ Trinamic drivers run in SPI mode. They require the CS (Chip Select) pin and a fe
 ### External Drivers
 
 External drivers only use the disable, step and direction pins.
+
+### Trinamic Drivers
+
+```yaml
+    motor0:
+      limit_neg_pin: gpio.33
+      limit_pos_pin: NO_PIN
+      limit_all_pin: NO_PIN
+      hard_limits: false
+      pulloff_mm: 1.000
+      standard_stepper:
+        step_pin: I2SO.2
+        direction_pin: I2SO.1
+        disable_pin: I2SO.0
+```
+
+**Grbl_ESP32 Firmware Example**
 
 ```C++
 // Motor Socket #1

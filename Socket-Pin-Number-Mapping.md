@@ -147,3 +147,127 @@ Here is a module
 // #7 GPIO_NUM_15
 // #8 GPIO_NUM_12
 ```
+
+TMC2130 Examples
+
+```yaml
+      #socket 1
+      tmc_2130:
+        cs_pin: i2so.3
+        step_pin: I2SO.2
+        direction_pin: I2SO.1
+        disable_pin: I2SO.0
+        spi_index: -1
+        r_sense_ohms: 0.110
+        run_amps: 0.750
+        hold_amps: 0.250
+        microsteps: 32
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+ 
+      #socket 2
+      tmc_2130:
+        cs_pin: i2so.6
+        step_pin: I2SO.5
+        direction_pin: I2SO.4
+        disable_pin: I2SO.7
+        spi_index: -1
+        r_sense_ohms: 0.110
+        run_amps: 0.750
+        hold_amps: 0.250
+        microsteps: 32
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+
+      #socket 3
+      tmc_2130:
+        cs_pin: i2so.11
+        step_pin: I2SO.10
+        direction_pin: I2SO.9
+        disable_pin: I2SO.8
+        spi_index: -1
+        r_sense_ohms: 0.110
+        run_amps: 0.750
+        hold_amps: 0.250
+        microsteps: 32
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+
+      #socket #4
+      tmc_2130:
+        cs_pin: i2so.14
+        step_pin: I2SO.13
+        direction_pin: I2SO.12
+        disable_pin: I2SO.15
+        spi_index: -1
+        r_sense_ohms: 0.110
+        run_amps: 0.750
+        hold_amps: 0.250
+        microsteps: 32
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+  
+    #socket #5
+      tmc_2130:
+        cs_pin: i2so.19
+        step_pin: I2SO.18
+        direction_pin: I2SO.17
+        disable_pin: I2SO.16
+        spi_index: -1
+        r_sense_ohms: 0.110
+        run_amps: 0.750
+        hold_amps: 0.250
+        microsteps: 32
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+
+    #socket #6
+      tmc_2130:
+        cs_pin: i2so.22
+        step_pin: I2SO.21
+        direction_pin: I2SO.20
+        disable_pin: I2SO.23
+        spi_index: -1
+        r_sense_ohms: 0.110
+        run_amps: 0.750
+        hold_amps: 0.250
+        microsteps: 32
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: CoolStep
+        homing_mode: CoolStep
+        use_enable: false
+```

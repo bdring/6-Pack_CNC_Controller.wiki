@@ -51,6 +51,20 @@ Huanyang:
   speed_map: 0=0% 0=25% 6000=25% 24000=100%
 ```
 
+Module Socket #4 
+```yaml
+Huanyang:
+  uart:
+    txd_pin: gpio.14
+    rxd_pin: gpio.15
+    rts_pin: gpio.13
+    baud: 9600
+    mode: 8N1
+  modbus_id: 1
+  tool_num: 10
+  speed_map: 0=0% 0=25% 6000=25% 24000=100%
+```
+
 ### Grbl_ESP32 Machine Definition Examples
 
 Socket #1 cannot be used because all pins are input only

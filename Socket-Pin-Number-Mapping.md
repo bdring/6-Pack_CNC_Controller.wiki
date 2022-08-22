@@ -1,8 +1,10 @@
-### Stepper Motor Pin mapping 1-6 Right to Left
+# Stepper Motor Pin mapping 1-6 Right to Left
 
 Note: On early versions 123456 is labeled XYZABC, but axis letters may be assigned to any socket. Change the numbers in the definitions to the axis letter you want to use. Valid axis letters are X, Y, Z, A, B, and C. You can also have a second motor for each axis like X2, Y2, etc. You do not need to specify them in any special order. Any motor number can be used for any axis letter. 
 
-FluidNC
+## FluidNC
+
+Note: `ms3_pin:` is used as `cs_pin:` with SPI stepper drivers 
 
 ```yaml
 

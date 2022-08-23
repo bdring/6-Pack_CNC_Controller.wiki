@@ -4,7 +4,7 @@ Note: On early versions 123456 is labeled XYZABC, but axis letters may be assign
 
 ## FluidNC
 
-Note: `ms3_pin:` is used as `cs_pin:` with SPI stepper drivers 
+**Note:** Replace `ms3_pin:` with `cs_pin:` for use with SPI stepper drivers.
 
 ```yaml
 

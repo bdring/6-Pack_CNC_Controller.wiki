@@ -25,6 +25,9 @@ The controller uses a plug in ESP32 Dev Kit Module. There is some great informat
 
 The recommended voltage is 12VDC - 36VDC (40VDC Max) for version 1.5 and later and 12VDC - 24VDC (28VDC Max) for earlier versions. Current should be rated for whatever your stepper drivers will need plus about 1A extra for the rest of the electronics.
 
+<img src="https://github.com/bdring/6-Pack_CNC_Controller/wiki/images/main_power.png" width="250">
+
+
 ### Installing Modules
 
 Always turn off power and disconnect the USB before installing or removing CNC I/O Modules and Stepper Driver Modules. Make sure the modules are aligned and oriented correctly. A module off by one pin or rotated can do a lot of permanent damage. Double check before applying power. 

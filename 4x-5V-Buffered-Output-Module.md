@@ -41,6 +41,17 @@ coolant:
   delay_ms: 0
 ```
 
+```yaml
+laser:
+  tool_num: 0
+  speed_map: 0=0.0% 1000=100.0%
+  output_pin: gpio.26
+  enable_pin: gpio.4
+  disable_with_s0: false
+  s0_with_disable: false
+  pwm_hz: 5000
+```
+
 ### Grbl_ESP32 Examples
 
 Here is an example using Module Socket #3.

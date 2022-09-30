@@ -32,6 +32,12 @@ If you need a higher voltage, you need to supply that yourself. Just wire the po
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/switch_nums.png" width="400">
 
+### Simple 2 Wire Switches
+
+Simple 2 wire mechanical switches connect to the signal and ground pins as shown below. It does not matter which wire goes to either terminal. This will work for normally open and normally closed switches. You simply need to change the [active state attribute](http://wiki.fluidnc.com/en/config/config_IO#input-pin-attributes) if the switch is reporting as active when it is not (:high or :low).
+
+<img src="https://github.com/bdring/6-Pack_CNC_Controller/wiki/images/simple_switch_wiring.jpg" width="400">
+
 ### Example Machine Definitions
 
 This module can be used on CNC I/O Module Sockets #1,#2,#3,& #4

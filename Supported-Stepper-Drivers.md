@@ -14,6 +14,10 @@ These are advanced drivers that use SPI communication to setup features. We curr
 
 [See this page](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)
 
+## Trinamic UART Controller Module
+
+It is **not** compatible with these drivers. If you want to use drivers like the TMC2209, you must buy those in stepstick mode (no UART)
+
 ## External Drivers   
 
 These are the large, enclosed drivers with big heatsinks. Please avoid the really cheap TB6600 based drivers.

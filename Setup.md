@@ -34,7 +34,15 @@ Always turn off power and disconnect the USB before installing or removing CNC I
 
 **Again: An improperly insert module can destroy everything!**
 
-Power On Check List
+### Stepper Motor Connection
+
+The stepper motor wires are connected with each coil going on adjacent pins as shown below. You can determine which wires belong to a coil using a meter. Check the resistance level. It is listed on the stepper motor datasheet, but is generally in the 2-40 Ohm range. If the 2 wires being checked do not belong the same coil the circuit should be open. Another way to check is to connect 2 wires together and try to turn the motor. It should be noticeably harder to spin compared to no wires being connected together.
+
+If the wire colors are black, green, red and blue, they almost always go to the coils as shown below.
+
+ <img src="https://github.com/bdring/6-Pack_CNC_Controller/wiki/images/coil_order.png" width="250">
+
+## Power On Check List
 
 - Program the ESP32 for the first time when it is not installed
 - Verify the startup messages via a [USB serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) connection.  

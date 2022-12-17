@@ -7,9 +7,7 @@ This module has (4) [On Semi NCV8403A](https://www.onsemi.com/pub/Collateral/NCV
 - Output Terminals: 8A Continuous
 - MOSFET Rating: 42V 10A (Inductive load protected)
 
-<img src="https://user-images.githubusercontent.com/189677/92537133-fefaea00-f200-11ea-8a42-2a3099175c06.jpg" width="400">
-
-<img src="https://user-images.githubusercontent.com/189677/92543840-1ababc00-f212-11ea-96d8-02942543e411.jpg" width="400">
+<img src="https://github.com/bdring/6-Pack_CNC_Controller/wiki/images/mosfet_rendering.png" width="400">
 
 
 The central (2) terminal block is used for the power. The plug in mate can be oriented so the wires come in the top or either side. There are + and - terminals for each load.

@@ -18,7 +18,7 @@ These are advanced drivers that use SPI communication to setup features. We curr
 
 It is **not** compatible with these drivers. If you want to use drivers like the TMC2209, you must buy those in stepstick mode (no UART)
 
-It was not possible to make a controller that supports External, StepStick, SPI and UART in the same socket. I feel the SPI drivers cover a wider range of features and power levels, so I decided to support SPI instead of UART types.
+It was not possible to make a controller that supports External, StepStick, SPI and UART in the same socket. UART controller drivers typically only support 4 addresses, so would not work in the 6 pack anyway.
 
 ## External Drivers   
 

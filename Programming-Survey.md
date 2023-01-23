@@ -4,6 +4,8 @@ If you ordered a programmed ESP32 with your 6 Pack via Tindie and want a custom 
 
 Please copy the text below and place your answers after each question. Reply to to me via the Tindie message system.
 
+- What is your name? (The Tindie messages do not show that to me)
+- What is your Tindie order number? 
 - Motors
   - How many motors are you using and what axes are they used for. Answer examples (XYZ, XYYZ, XXYYZ, etc). Max of 6 letter axes and 2 motors per axis. 
   - What type of [motor drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Supported-Stepper-Drivers) are you using? (Stepstick, TMC2130, TMC5160 or External Modules)

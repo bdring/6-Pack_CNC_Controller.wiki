@@ -1,0 +1,24 @@
+# Programming Survey
+
+If you ordered a programmed ESP32 with your 6 Pack via Tindie and want a custom configuration, please answer the questions on this survey. The config will only cover the hardware and I/O. You will still need to fine tune the speeds, acceleration and motion ranges yourself. Help is available from our Discord server.
+
+Please copy the text below and place your answers after each question. Reply to to me via the Tindie message system.
+
+- Motors
+  - How many motors are you using and what axes are they used for. Answer examples (XYZ, XYYZ, XXYYZ, etc). Max of 6 letter axes and 2 motors per axis. 
+  - What type of [motor drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Supported-Stepper-Drivers) are you using? (Stepstick, TMC2130, TMC5160 or External Modules)
+- Switches (only specify as many as you have inputs for)
+  - Limit switches  
+    - List all limit switches you are using. If there are 2 on an axis are they separate or wired to the same input ? Answer examples (X-min, X-max, Y-dual (wired together), Z-max). 
+    - If an axis uses more than one switch, which direction does it home? (toward min or max end of travel)
+  - Are you using a Z Probe? If so, if it is more than just a touch plate send a link to it.
+  - List any other switches here (Reset, Feedhold, Run, etc)
+- Spindle
+  - What Type of Spindle and/or Laser are you using?
+- Accessories
+  - Are there any accessories you want to control? (Vacuum, Coolant, etc)
+- Unused Modules
+  - Did you purchase any modules that you do not plan to use right away?
+- Networking. 
+  - Do you want to use Bluetooth or Wifi?
+- Is there anything I left out? Did you purchase any module for special use not covered above.  

@@ -2,7 +2,7 @@
 
 If you ordered a programmed ESP32 with your 6 Pack via Tindie and want a custom configuration, please answer the questions on this survey. The config will only cover the hardware and I/O. You will still need to fine tune the speeds, acceleration and motion ranges yourself. Help is available from our Discord server.
 
-Please copy the text below and place your answers after each question. Reply to to me via the Tindie message system.
+Please copy the text below and place your answers after each question. Reply to me via the Tindie message system.
 
 - What is your name? (The Tindie messages do not show that to me)
 - What is your Tindie order number? 

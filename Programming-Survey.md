@@ -9,14 +9,16 @@ Please copy the text below and place your answers after each question. Reply to 
 - Motors
   - How many motors are you using and what axes are they used for. Answer examples (XYZ, XYYZ, XXYYZ, etc). Max of 6 letter axes and 2 motors per axis. 
   - What type of [motor drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Supported-Stepper-Drivers) are you using? (Stepstick, TMC2130, TMC5160 or External Modules)
+  - **Do not include** any information about step/mm, microstepping, speeds or travel length. You must add that and tune the machine yourself.
 - Switches (only specify as many as you have inputs for)
   - Limit switches  
-    - List all limit switches you are using. If there are 2 on an axis are they separate or wired to the same input ? Answer examples (X-min, X-max, Y-dual (wired together), Z-max). 
+    - List all limit switches you are using. If there are 2 on an axis, are they separate or wired to the same input? Answer examples (X-min, X-max, Y-dual (wired together), Z-max). 
     - If an axis uses more than one switch, which direction does it home? (toward min or max end of travel)
   - Are you using a Z Probe? If so, if it is more than just a touch plate send a link to it.
   - List any other switches here (Reset, Feedhold, Run, etc)
 - Spindle
-  - What Type of Spindle and/or Laser are you using?
+  - What Type of Spindle and/or Laser are you using? Brand and model number only please
+  - How do you want it controlled? PWM, 0-10V, etc
 - Accessories
   - Are there any accessories you want to control? (Vacuum, Coolant, etc)
 - Unused Modules

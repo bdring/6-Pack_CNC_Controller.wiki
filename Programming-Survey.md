@@ -1,6 +1,6 @@
 # Programming Survey
 
-If you ordered a programmed ESP32 with your 6 Pack via Tindie and want a custom configuration, please answer the questions on this survey. The config will only cover the hardware and I/O. You will still need to fine tune the speeds, acceleration and motion ranges yourself. Help is available from our Discord server.
+If you ordered a programmed ESP32 with your 6 Pack via Tindie and want a custom configuration, please answer the questions on this survey. The config will only cover the hardware and I/O. You will still need to fine tune the speeds, acceleration and motion ranges yourself. Help is available from our Discord server. If you are using complex, experimental or DIY circuits, I will not program for those. 
 
 Please copy the text below and place your answers after each question. Reply to me via the Tindie message system.
 
@@ -11,8 +11,9 @@ Please copy the text below and place your answers after each question. Reply to 
   - What type of [motor drivers](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Supported-Stepper-Drivers) are you using? (Stepstick, TMC2130, TMC5160 or External Modules)
   - **Do not include** any information about step/mm, microstepping, speeds or travel length. You must add that and tune the machine yourself.
 - Switches (only specify as many as you have inputs for)
-  - Limit switches  
+  - Limit switches (I will only program for mechanical switches. If you you are using optical or proximity switches, you must do it yourself)
     - List all limit switches you are using. If there are 2 on an axis, are they separate or wired to the same input? Answer examples (X-min, X-max, Y-dual (wired together), Z-max). 
+    - Are the switches N.O. or N.C.
     - If an axis uses more than one switch, which direction does it home? (toward min or max end of travel)
   - Are you using a Z Probe? If so, if it is more than just a touch plate send a link to it.
   - List any other switches here (Reset, Feedhold, Run, etc)

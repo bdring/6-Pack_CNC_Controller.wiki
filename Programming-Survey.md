@@ -27,3 +27,15 @@ Please copy the text below and place your answers after each question. Reply to 
 - Networking. 
   - Do you want to use Bluetooth or Wifi?
 - Is there anything I left out? Did you purchase any module for special use not covered above.  
+
+
+# Tips
+
+ - General
+   - Don't worry about getting this perfect on the first try. FluidNC and the 6 Pack are designed to be super flexible. It is very easy to change anything quickly. You just edit a text file and upload. Trust me, you will quickly become and expert in this.
+ - Switches
+   - Be sure to count all the switches you have specified. Make sure you have enough inputs for them.
+   - Limit Switches
+      - A basic setup is X-min, Y-min and Z-max. (most people would always home Z up.)
+      - Dual motor axes. If you want auto squaring, you need one switch for each motor on the homing side. If you want switches at both ends, most people will only need one side to have that switch.
+      - Using soft (software) limits is a good alternative to putting switches at both ends. The firmware will prevent you from moving outside the range. 

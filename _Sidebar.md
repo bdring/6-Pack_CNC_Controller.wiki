@@ -7,6 +7,7 @@
   - [I/O Modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping#cnc-io-module-pin-mapping)
 - [StallGuard setup](https://github.com/bdring/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)
 - [Expansion connector](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Expansion-Connector)
+- [FluidNC Config Files](https://github.com/bdring/6-Pack_CNC_Controller/wiki/FluidNC-Config-Files)
 
 ### CNC I/O Modules
 - [List of modules](https://github.com/bdring/6-Pack_CNC_Controller/wiki/CNC-I-O-Module-List)

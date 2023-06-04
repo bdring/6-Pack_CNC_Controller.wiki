@@ -41,7 +41,7 @@ relay:
 
 ```yaml
 relay:
-  output_pin: gpio.24
+  output_pin: i2so.24
   enable_pin: NO_PIN
   direction_pin: NO_PIN
   disable_with_s0: false

@@ -39,13 +39,15 @@ Before using the parameters must be setup per below.
 Module Socket #3 
 
 ```yaml
+uart1:
+  txd_pin: gpio.26
+  rxd_pin: gpio.16
+  rts_pin: gpio.4
+  baud: 9600
+  mode: 8N1
+
 Huanyang:
-  uart:
-    txd_pin: gpio.26
-    rxd_pin: gpio.16
-    rts_pin: gpio.4
-    baud: 9600
-    mode: 8N1
+  uart_num: 1
   modbus_id: 1
   tool_num: 0
   speed_map: 0=0% 0=25% 6000=25% 24000=100%
@@ -53,13 +55,15 @@ Huanyang:
 
 Module Socket #4 
 ```yaml
+uart1:
+  txd_pin: gpio.14
+  rxd_pin: gpio.15
+  rts_pin: gpio.13
+  baud: 9600
+  mode: 8N1
+
 Huanyang:
-  uart:
-    txd_pin: gpio.14
-    rxd_pin: gpio.15
-    rts_pin: gpio.13
-    baud: 9600
-    mode: 8N1
+  uart_num: 1
   modbus_id: 1
   tool_num: 10
   speed_map: 0=0% 0=25% 6000=25% 24000=100%
